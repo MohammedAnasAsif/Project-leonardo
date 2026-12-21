@@ -1,0 +1,49 @@
+{
+  "story": "metr-2025",
+  "media": {
+    "card-01.png": "039f349b2d83934e79973bc86c2702915238203114715969fce1353d15ff9321",
+    "card-02.png": "a4c52b7cfbb6546fb05b1a724bd97bfa51b13f8d82c2b8cf25bad2a9ffd0f941",
+    "card-03.png": "a7353a9044760d41d349f8bd5959ec87cb31f33a604ba0096ad6f5ccd809a349",
+    "card-04.png": "c56c93e6bbc4b93a4a7139239af9b8a69005f14ca448abd3254e6d8e79349500",
+    "card-05.png": "ddb9ad0aa7af1ee922df740088ba59857e906b142ddbc49fe09408d2f67a48f7",
+    "card-06.png": "121aeaa48b451bbdb4cbc829cce60a3c30b899156cbdb2bc5544eff0f2f92c41",
+    "card-07.png": "c8ebac3c3b5a2d50fbb0004ee8e293f96ac18a82e1cc3912df6a3b976f564934",
+    "card-08.png": "8e1d6b7122840302ae686883a84c4496bb6c99712159d99d783682b6cc94d67a",
+    "card-09.png": "cb220dc48c1047a2e73e6fb0bdffc9040d5703ae05f2bbeda17227cc101ae118",
+    "Leonardo.mp4": "ab0071b49df4e0865bad23f825dd5574494023a754415d1dd4b11b35850a4eca"
+  },
+  "posts": {
+    "linkedin": {
+      "copy": "A coding assistant can produce a patch in seconds. How much time did it save by the time the patch was ready to merge?\n\nIn early 2025, METR studied 16 experienced open-source developers doing 246 tasks in familiar projects. Researchers randomly assigned which tasks allowed AI. Developers reported time spent on implementation, including revisions after review.\n\nAfter the trial, the developers estimated that AI had cut their time by 20%. METR’s analysis of reported hours estimated a 19% increase instead. The 95% confidence interval ranged from 2% to 39% longer.\n\nA later study suggested possible gains, but the size of the effect is uncertain. In February 2026, METR described how developers could decline to participate or leave out tasks where they especially wanted AI. That can hide some of the benefit.\n\nFor engineering teams, I’d keep two columns in a pilot. In one, record the time people expect to save. In the other, track work through review and rework. Check defect rates alongside both before changing delivery estimates.\n\nBecker, Rush, Barnes & Rein, July 2025 preprint https://arxiv.org/abs/2507.09089v2\nMETR’s follow-up https://metr.org/blog/2026-02-24-uplift-update/",
+      "files": []
+    },
+    "x": {
+      "copy": "1/ Can developers tell how much time AI saves? After a 2025 experiment they estimated a 20% time saving. The researchers estimated a 19% increase in time from the developers’ reported implementation hours. https://arxiv.org/abs/2507.09089v2\n\n2/ METR randomly allowed or disallowed AI across 246 tasks. The 16 developers worked on familiar open-source projects. Their reported implementation time included revisions after review. The estimated increase had a wide 95% confidence interval of 2% to 39%.\n\n3/ A later experiment exposed a sampling problem. If you rely on AI, would you volunteer to give it up for some tasks? METR says that selection makes the size of any current gains hard to estimate. https://metr.org/blog/2026-02-24-uplift-update/\n\n4/ A practical test for a team today — record expected time savings before starting. Compare similar work with and without AI through review. Check defects too. A quicker first draft is only part of the calculation.",
+      "files": []
+    },
+    "threads": {
+      "copy": "I keep coming back to the gap between finishing a first draft and getting a change through review.\n\nIn a 2025 trial, 16 developers thought AI saved them 20% of their time. METR estimated 19% longer from their reported hours across 246 tasks. That’s one group using earlier tools.\n\nIf you’ve tried timing this, where did you stop the clock?\n\nhttps://arxiv.org/abs/2507.09089v2",
+      "files": []
+    },
+    "carousel": {
+      "copy": "Did AI save time? In this early 2025 trial, the developers’ impressions and the time they reported pointed in opposite directions. The chart sets time without AI to 100. The bars show relative time, not minutes.\n\nA later experiment hinted at gains, but selection complicates the estimate. Developers who benefit most might avoid giving up their tools. This case can’t tell us how much time today’s tools save.\n\nMeasuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\nJoel Becker, Nate Rush, Elizabeth Barnes and David Rein · July 2025 preprint\nhttps://arxiv.org/abs/2507.09089v2\nMETR · February 24, 2026\nhttps://metr.org/blog/2026-02-24-uplift-update/\n\nAI-generated illustration. The Reel uses synthetic narration and an original Leonardo score.",
+      "files": [
+        "card-01.png",
+        "card-02.png",
+        "card-03.png",
+        "card-04.png",
+        "card-05.png",
+        "card-06.png",
+        "card-07.png",
+        "card-08.png",
+        "card-09.png"
+      ]
+    },
+    "reel": {
+      "copy": "Did AI save time? In this early 2025 trial, the developers’ impressions and the time they reported pointed in opposite directions. The chart sets time without AI to 100. The bars show relative time, not minutes.\n\nA later experiment hinted at gains, but selection complicates the estimate. Developers who benefit most might avoid giving up their tools. This case can’t tell us how much time today’s tools save.\n\nMeasuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\nJoel Becker, Nate Rush, Elizabeth Barnes and David Rein · July 2025 preprint\nhttps://arxiv.org/abs/2507.09089v2\nMETR · February 24, 2026\nhttps://metr.org/blog/2026-02-24-uplift-update/\n\nAI-generated illustration. The Reel uses synthetic narration and an original Leonardo score.",
+      "files": [
+        "Leonardo.mp4"
+      ]
+    }
+  }
+}

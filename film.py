@@ -4,7 +4,7 @@ fps=24
 sr=24000
 clips=[sf.read(f'{i}.wav')[0] for i in range(10)]
 lines=open('lines.txt',encoding='utf-8-sig').read().replace('A I','AI').replace('two hundred and forty six','246').replace('twenty twenty five','2025').replace('nineteen percent','19%').replace('twenty percent','20%').splitlines()
-length=[math.ceil(len(a)/1000)+10 for a in clips]+[104]
+length=[math.ceil(len(a)/1000)+10 for a in clips]+[204]
 N=sum(length)
 mix=np.zeros(N*1000)
 for i,a in enumerate(clips):
@@ -22,8 +22,8 @@ for k in range(0,len(t)-2400,sr):
 mix*=np.clip((t[-1]-t)/1.6,0,1)
 sf.write('mix.wav',mix,sr)
 p=sp.Popen([ff.get_ffmpeg_exe(),'-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','24','-i','-','-i','mix.wav','-c:v','libx264','-preset','veryfast','-crf','17','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart','Leonardo.mp4'],stdin=sp.PIPE)
-titles=['Did AI save time?','Early 2025','246 tasks','Random assignment','20% less','The work logs','Time per task','One small study','Your next test','Follow the work','Study notes']
-sub=['','16 developers','Open source','AI allowed  /  AI off','Perceived time','Reported hours','No AI = 100','Earlier tools','01   Predict','02   Track','']
+titles=['Did AI save time?','Early 2025','246 tasks','Random assignment','20% less','Reported effort','Time per task','One small study','Your next test','Follow the work','Study notes']
+sub=['','16 developers','Open source','AI allowed  /  AI off','Perceived time','Implementation time','No AI = 100','Earlier tools','01   Predict','02   Track','']
 proof=Image.new('RGB',(880,1564))
 for i,n in enumerate(length):
  base(i,1920,True)
@@ -39,7 +39,12 @@ for i,n in enumerate(length):
  raw=g.im
  for j in range(n):
   a=raw.copy();g.d=ImageDraw.Draw(a);u=j/n
-  if i==6:chart(700,min(1,u*3)**.55)
+  if i==10 and j<95:
+   g.d.rectangle((0,290,1080,1920),K)
+   txt(85,400,'February 2026',82,'georgiai',O)
+   txt(85,655,'A later trial suggested gains. Selection bias makes the size of any benefit uncertain.',59,'arial',W,820)
+   txt(85,1220,'METR   /   24 FEB 2026',39,'consola',O)
+  elif i==6:chart(700,min(1,u*3)**.55)
   elif i==1:
    for l in range(16):
     x=140+l%4*215;y=690+l//4*147
@@ -72,7 +77,7 @@ for i,n in enumerate(length):
    txt(80,745,'2025',222,'georgiai',O)
    txt(90,1060,'FEBRUARY   —   JUNE',44,'consola')
   elif i and i<10:dial(500,917,282,2*math.pi*(u+i)/3)
-  if j==n//2:proof.paste(a.resize((220,391)),(i%4*220,i//4*391))
+  if j==n//2 or (i==10 and j==48):proof.paste(a.resize((220,391)),((3 if i==10 and j==48 else i%4)*220,i//4*391))
   if j<6 and i:a=Image.blend(prev,a,(j+1)/6)
   if i==10 and j>n-15:a=Image.blend(Image.new('RGB',a.size,K),a,(n-j)/15)
   p.stdin.write(a.tobytes())

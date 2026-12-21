@@ -31,7 +31,7 @@ def dial(x,y,r,a):
   d.line([p(r),p(r-(31 if j%5==0 else 12))],ink,5 if j%5==0 else 2)
  t=a;d.line([(x,y),p(r-42)],accent,11);d.ellipse((x-15,y-15,x+15,y+15),accent)
 def chart(y,u):
- for j,(s,v) in enumerate([('NO AI    /    BASELINE',100),('AI    /    PERCEIVED',80),('AI    /    ESTIMATED',119)]):
+ for j,(s,v) in enumerate([('NO AI    /    BASELINE',100),('AI    /    RETROSPECTIVE',80),('AI    /    MODEL ESTIMATE',119)]):
   b=y+j*151
   txt(85,b,s,31,'consolab');txt(844,b,str(v),37,'consolab')
   d.rectangle((85,b+55,85+int(7*v*u),b+92),[ink,'#888888',accent][j])
@@ -42,7 +42,7 @@ pages=[
 ('One task at a time','AI allowed|AI off','Developers defined the work first. Researchers randomly assigned access to AI, then compared reported work time, including revisions after review.'),
 ('After the trial','20% less','That’s how much time developers thought AI had saved them. The researchers’ estimate from reported hours went the other way.'),
 ('Time per task','','With AI allowed, the estimated increase was 19%. The 95% confidence interval ran from 2% to 39% longer.'),
-('Who volunteers?','A later study ran into a problem. Some developers were reluctant to give up AI for a trial.','If the people who benefit most opt out, a study can miss some of the gains. Today’s tools and teams may also differ.'),
+('Who volunteers?','A later trial hinted at gains. Some developers were reluctant to give up AI for a trial.','If the people who benefit most opt out, a study can miss some of the gains. Today’s tools and teams may also differ.'),
 ('Run a small test','01    Predict the time.|02    Log the work.|03    Count the fixes.','Compare similar tasks with and without AI. Include review and rework. A fast first draft can still take a long time to ship.'),
 ('Reading list','Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity','Joel Becker, Nate Rush, Elizabeth Barnes & David Rein  /  July 2025|arXiv 2507.09089v2  ·  Preprint')]
 sheet=Image.new('RGB',(810,1014))

@@ -8,7 +8,7 @@ In early 2025, METR studied 16 experienced open-source developers doing 246 task
 
 After the trial, the developers estimated that AI had cut their time by 20%. METR’s analysis of reported hours estimated a 19% increase instead. The 95% confidence interval ranged from 2% to 39% longer.
 
-There’s a catch in trying to repeat this today. In February 2026, METR described how developers could decline to participate or leave out tasks where they especially wanted AI. That can hide some of the benefit.
+A later study suggested possible gains, but the size of the effect is uncertain. In February 2026, METR described how developers could decline to participate or leave out tasks where they especially wanted AI. That can hide some of the benefit.
 
 For engineering teams, I’d keep two columns in a pilot. In one, record the time people expect to save. In the other, track work through review and rework. Check defect rates alongside both before changing delivery estimates.
 
@@ -17,7 +17,7 @@ METR’s follow-up https://metr.org/blog/2026-02-24-uplift-update/
 
 ## X · four posts
 
-1/ Can developers tell how much time AI saves? After a 2025 experiment they estimated a 20% time saving. The researchers estimated a 19% increase in time from the developers’ own work logs. https://arxiv.org/abs/2507.09089v2
+1/ Can developers tell how much time AI saves? After a 2025 experiment they estimated a 20% time saving. The researchers estimated a 19% increase in time from the developers’ reported implementation hours. https://arxiv.org/abs/2507.09089v2
 
 2/ METR randomly allowed or disallowed AI across 246 tasks. The 16 developers worked on familiar open-source projects. Their reported implementation time included revisions after review. The estimated increase had a wide 95% confidence interval of 2% to 39%.
 
@@ -39,7 +39,7 @@ https://arxiv.org/abs/2507.09089v2
 
 Did AI save time? In this early 2025 trial, the developers’ impressions and the time they reported pointed in opposite directions. The chart sets time without AI to 100. The bars show relative time, not minutes.
 
-A later experiment faced a challenge. Developers who benefit most might avoid giving up their tools. This case can’t tell us how much time today’s tools save.
+A later experiment hinted at gains, but selection complicates the estimate. Developers who benefit most might avoid giving up their tools. This case can’t tell us how much time today’s tools save.
 
 Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
 Joel Becker, Nate Rush, Elizabeth Barnes and David Rein · July 2025 preprint
@@ -47,4 +47,4 @@ https://arxiv.org/abs/2507.09089v2
 METR · February 24, 2026
 https://metr.org/blog/2026-02-24-uplift-update/
 
-AI-generated illustration and synthetic narration. Original score by Project Leonardo.
+AI-generated illustration. The Reel uses synthetic narration and an original Leonardo score.

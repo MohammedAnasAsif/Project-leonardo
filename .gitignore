@@ -17,3 +17,5 @@ __pycache__/
 /fix.py
 /scenes.txt
 .env*
+/.local/
+/revise.tmp

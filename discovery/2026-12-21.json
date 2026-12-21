@@ -1,0 +1,324 @@
+[
+  {
+    "source": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "published": "2026-12-21T14:00:00+00:00",
+    "priority": "24h"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "Learning parallel decoding for real-time quantum error correction",
+    "url": "https://www.nature.com/articles/s42256-026-01337-2",
+    "published": "2026-12-21T00:00:00+00:00",
+    "priority": "24h"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
+    "url": "https://www.nature.com/articles/s42256-026-01361-2",
+    "published": "2026-12-21T00:00:00+00:00",
+    "priority": "24h"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "A forward look on AI foundation models in computational fluid dynamics",
+    "url": "https://www.nature.com/articles/s42256-026-01342-5",
+    "published": "2026-12-21T00:00:00+00:00",
+    "priority": "24h"
+  },
+  {
+    "source": "Proceedings",
+    "title": "Lightweight network anomaly detection and low-overhead risk response for edge intelligence scenarios",
+    "url": "https://doi.org/10.1117/12.3142762",
+    "published": "2026-12-20T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "Demonstration study on the application of water quality enhancement technology of bypass MABRF-combined artificial wetland: taking a river in Jiangxia District, Wuhan City as an example",
+    "url": "https://doi.org/10.1117/12.3140712",
+    "published": "2026-12-19T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "Classification robots based on artificial intelligence efficiently handle construction waste",
+    "url": "https://doi.org/10.1117/12.3140190",
+    "published": "2026-12-19T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.31345",
+    "published": "2026-12-18T18:53:37+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "url": "https://arxiv.org/abs/2612.31328",
+    "published": "2026-12-18T18:47:47+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+    "url": "https://arxiv.org/abs/2612.31313",
+    "published": "2026-12-18T18:40:03+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "url": "https://arxiv.org/abs/2612.31309",
+    "published": "2026-12-18T18:38:11+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+    "url": "https://arxiv.org/abs/2612.31275",
+    "published": "2026-12-18T18:20:50+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "url": "https://arxiv.org/abs/2612.31265",
+    "published": "2026-12-18T18:16:31+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+    "url": "https://arxiv.org/abs/2612.31262",
+    "published": "2026-12-18T18:15:53+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Discovery of Adversarial Endgame Chess Positions",
+    "url": "https://arxiv.org/abs/2612.31237",
+    "published": "2026-12-18T17:59:10+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+    "url": "https://arxiv.org/abs/2612.31206",
+    "published": "2026-12-18T17:39:25+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+    "url": "https://arxiv.org/abs/2612.31191",
+    "published": "2026-12-18T17:23:03+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "MIT",
+    "title": "Concerto Biosciences is tapping into the power of microbial communities",
+    "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+    "published": "2026-12-18T11:00:00-05:00",
+    "priority": "7d"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "published": "2026-12-18T11:30:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "Innovative application of artificial intelligence in brand visual design under the five senses experience",
+    "url": "https://doi.org/10.1117/12.3139714",
+    "published": "2026-12-18T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "Design of an artificial intelligence-driven calculation and dynamic monitoring system for digital-based economy operational indicators",
+    "url": "https://doi.org/10.1117/12.3139497",
+    "published": "2026-12-18T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "OpenAI",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "published": "2026-12-18T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "MIT",
+    "title": "To adapt an AI model to a small device, keep its training notes concise",
+    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "published": "2026-12-17T16:00:00-05:00",
+    "priority": "7d"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "published": "2026-12-17T17:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "MIT Technology Review",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+    "published": "2026-12-17T09:40:09+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "OpenAI",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "published": "2026-12-17T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "DeepMind",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "published": "2026-12-16T20:03:38+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "DeepMind",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "published": "2026-12-16T16:00:35+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "MIT Technology Review",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+    "published": "2026-12-16T13:30:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "MIT Technology Review",
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+    "published": "2026-12-16T13:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Reports",
+    "title": "Artificial Intelligence as a Library Under the Americans with Disabilities Act",
+    "url": "https://doi.org/10.68481/wcbbu5",
+    "published": "2026-12-16T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+    "url": "https://www.nature.com/articles/s42256-026-01355-0",
+    "published": "2026-12-16T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
+    "url": "https://www.nature.com/articles/s42256-026-01344-3",
+    "published": "2026-12-16T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "Cumulative agentic skill creation through autonomous development and evolution",
+    "url": "https://www.nature.com/articles/s42256-026-01350-5",
+    "published": "2026-12-16T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "AeroACE achieves UAV control with temporal force-gated encoding and an expert dictionary network",
+    "url": "https://www.nature.com/articles/s42256-026-01348-z",
+    "published": "2026-12-16T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "A thank you to our referees",
+    "url": "https://www.nature.com/articles/s42256-026-01371-0",
+    "published": "2026-12-16T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "DeepMind",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "published": "2026-12-15T18:01:30+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "DeepMind",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "published": "2026-12-15T17:53:30+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "DeepMind",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "published": "2026-12-15T09:55:26+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "MIT Technology Review",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+    "published": "2026-12-15T08:24:23+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "published": "2026-12-15T08:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "OpenAI",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "published": "2026-12-15T06:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Reports",
+    "title": "Exploring the Potential for Artificial Intelligence to Strengthen Strategic Stability",
+    "url": "https://doi.org/10.55163/rtis4813",
+    "published": "2026-12-15T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Reports",
+    "title": "Bevond Access and Participation: Student Experiences Learnina Computer Science and Artificial Intelligence in U.S. Middle and High Schools",
+    "url": "https://doi.org/10.62572/9soyv",
+    "published": "2026-12-15T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Reports",
+    "title": "Artificial Intelligence in Clinical Care",
+    "url": "https://doi.org/10.25302/emv5.2021.2",
+    "published": "2026-12-15T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "published": "2026-12-14T20:00:00+00:00",
+    "priority": "7d"
+  }
+]

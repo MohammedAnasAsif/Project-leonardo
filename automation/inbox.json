@@ -1,0 +1,10 @@
+[
+  {
+    "task": "Evaluate free/open-source FFmpeg, Remotion, Manim, Kokoro/Piper and subtitle tooling for this specific PC; check license/performance.",
+    "route": "review"
+  },
+  {
+    "task": "Verify voice-specific rights, live native previews, account selection and owner approval for the exact release.",
+    "route": "review"
+  }
+]

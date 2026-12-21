@@ -4,7 +4,7 @@
     "route": "review"
   },
   {
-    "task": "Verify voice-specific rights, live native previews, account selection and owner approval for the exact release.",
+    "task": "Verify voice-specific rights, mobile overlay and full X thread previews, account selection and owner approval for the exact release.",
     "route": "review"
   }
 ]

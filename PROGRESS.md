@@ -50,3 +50,7 @@ Created shared research, brand, task and review instructions in GitHub. Local Co
 Chrome was minimized. Recovered with a separate authenticated window. Test compositions cleared, no send. Windows font FAQ supports rendered output under qualifying software licenses. No fonts redistributed. Music and ticks are original synthesis. Kokoro model license and af_heart file listing verified, individual voice provenance not independently confirmed. Desktop checks cannot certify mobile overlays.
 
 **Release safety.** All four offline tests passed, including simulated feed failure and recovery, stale and future exclusion, duplicate paper versions, changed copy, missing approval, duplicate send reservation and invalid receipt rejection. Test URLs are synthetic and confined to memory. No approved publication, no canonical live URL, no scheduling of posts and no extra expenditure. Next step is mobile review, rights clearance and explicit per-account approval.
+
+## 2026-12-22T00:03+05:30 — Local worker
+
+- Read instructions at 567ac9f76. 2 open checkboxes. See automation/inbox.json for manual items.

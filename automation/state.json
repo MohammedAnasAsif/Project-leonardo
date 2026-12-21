@@ -1,5 +1,5 @@
 {
-  "docs": "7a9dbfb0d6241782033250997dece75f818e2b67895a2559adde33613ebfef02",
+  "docs": "50d3ec0b63d0158c6a5845b7ac48adca8208be3de5d8c67c8018f00badbcc858",
   "errors": [],
   "feeds": {
     "DeepMind": "2026-12-21",
@@ -119,7 +119,7 @@
   "tracked": {
     "brand": "64d4b17ca6bdd32fe95b94f68799d4c1ed597928822605e93f0fae5ce87ae8ba",
     "protocol": "ca027c4d3c38cfd0eff167fecf777418fe4b92f863498473ee37e5390eb71d03",
-    "queue": "047eb1427ca468bd072b7f187a4342c993dc74020e42e4e7f54489582e83a773",
+    "queue": "c27c881fe8ab3b1d40b2926c03cab4939b9864bce157d82c6547d5f878fc8948",
     "review": "3c8e6ae4b5ded34995a07d1ac54d98f6e43cdbf25fe9ae949fc7c02c9354d32b"
   }
 }

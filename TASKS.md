@@ -28,3 +28,4 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
 - [ ] run:verify day-one-v2
 - [ ] run:mix rotation-v1
 - [ ] Verify voice-specific rights, live native previews, account selection and owner approval for the exact release.
+- [ ] run:brief week-one

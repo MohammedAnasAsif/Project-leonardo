@@ -25,6 +25,15 @@ def publish_report(head,files):
  finally:os.environ.pop('GIT_INDEX_FILE')
  git('push','origin',commit+':refs/heads/main')
  git('merge','--ff-only',commit)
+def shortlist(rows):
+ # Diversify sources within freshness buckets. Never promote metadata to verified claims.
+ picked=[];used=set()
+ for band in ('24h','7d'):
+  for r in rows:
+   if r['priority']==band and r['source'] not in used:
+    picked.append(r);used.add(r['source'])
+ return picked
+
 def run():
  if git('branch','--show-current')!='main' or git('remote','get-url','origin')!=REPO or git('remote','get-url','--push','origin')!=REPO:raise RuntimeError('Unexpected branch or remote')
  git('fetch','origin','main')
@@ -42,6 +51,8 @@ def run():
  state=json.loads(read('automation/state.json')) if exists else dict(feeds={},seen=[],jobs={},errors=[],docs='',history=[])
  files={};notes=[]
  if fingerprint!=state['docs']:
+  for i,section in enumerate(['protocol','brand','queue','review']):
+   state.setdefault('tracked',{})[section]=release.digest(docs[i].encode())
   state['docs']=fingerprint
   pending=re.findall(r'^- \[ \] (.*)',docs[2],re.M)
   notes.append('Read instructions at '+head[:9]+'. '+str(len(pending))+' open checkboxes. See automation/inbox.json for manual items.')
@@ -61,6 +72,7 @@ def run():
    path='discovery/'+day+'.json'
    previous=json.loads(read(path)) if git('ls-tree','--name-only',head,path) else []
    files[path]=json.dumps(previous+fresh,indent=2,ensure_ascii=False)+'\n'
+   files['discovery/shortlist.json']=json.dumps(shortlist(previous+fresh),indent=2,ensure_ascii=False)+'\n'
    if day not in state['history']:state['history'].append(day)
    notes.append(f'{len(fresh)} new unverified leads in {path}.')
   if fresh:
@@ -72,13 +84,14 @@ def run():
    notes.append('Pending retry: '+', '.join(errors) if errors else 'Feed failures recovered.')
    state['errors']=errors
   if errors:logging.warning('retry %s',errors)
- for stamp,url in list(state.get('papers',{}).items())[:1]:
+ for stamp,url in list(state.get('papers',{}).items())[:2]:
   try:
    count=editor.index_paper(url,LOCAL)
    notes.append(f'Indexed {count} PDF pages locally for {url}. Full editorial reading and verification pending.')
    del state['papers'][stamp]
   except Exception:
    logging.exception('paper retry')
+   state['papers'][stamp]=state['papers'].pop(stamp)
    if stamp not in state.setdefault('paper_errors',[]):
     notes.append('PDF indexing pending retry for '+url)
     state['paper_errors'].append(stamp)
@@ -89,6 +102,12 @@ def run():
    if kind=='discover':
     if not all(state['feeds'].get(s)==day for s in discovery.SOURCES):continue
     outcome='done, '+str(len(state['feeds']))+' feeds checked'
+   elif kind=='brief':
+    if not state['history']:continue
+    name='discovery/'+state['history'][-1]+'.json'
+    rows=json.loads(files[name] if name in files else read(name))
+    files['discovery/shortlist.json']=json.dumps(shortlist(rows),indent=2,ensure_ascii=False)+'\n'
+    outcome='done, '+str(len(shortlist(rows)))+' source-diverse leads for editorial review'
    elif kind=='verify':
     if release.manifest()!=json.loads(read('MANIFEST.json')):raise ValueError('manifest mismatch')
     outcome='done, ZIP, copy limits, hashes and full decode '+release.verify(cfg['ffmpeg'])+'s'
@@ -119,4 +138,3 @@ if __name__=='__main__':
   except Exception:
    logging.exception('failed; retry next interval')
    sys.exit(1)
-

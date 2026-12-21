@@ -41,3 +41,14 @@ If you could replay just one decision from a failed attempt, how would you pick 
 ## Visual exploration
 
 The separate chess collage is illustrative artwork for [Discovery of Adversarial Endgame Chess Positions](https://arxiv.org/abs/2612.31237), a different preprint. No reconstructed match or numerical claim is implied. Its research review remains open.
+
+### Instagram caption for the robotics carousel
+
+A robot drops a carton. Did the mistake happen at release, or when it first located the tray?
+
+The AuroRUA researchers tried recovering from the earlier decision in simulation. They kept successful retries and removed the hints from the training examples. In a separate physical test, the single arm completed 17 of 25 attempts. Those trials involved five specific tasks, judged by an operator under time limits. They tell us about the system as a whole.
+
+Li, He, Jin, Hou and Pan · AuroRUA · December 18, 2026 preprint
+https://arxiv.org/abs/2612.31345v1
+
+The cover is a synthetic illustration. The carton is an explanatory example. Figures use Tables III and VII.

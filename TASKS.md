@@ -24,8 +24,8 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
 
 ## Worker queue
 
-- [ ] run:discover daily
-- [ ] run:verify day-one-v2
-- [ ] run:mix rotation-v1
-- [ ] Verify voice-specific rights, live native previews, account selection and owner approval for the exact release.
-- [ ] run:brief week-one
+- [x] run:discover daily
+- [x] run:verify day-one-v2
+- [x] run:mix rotation-v1
+- [ ] Verify voice-specific rights, mobile overlay and full X thread previews, account selection and owner approval for the exact release.
+- [x] run:brief week-one

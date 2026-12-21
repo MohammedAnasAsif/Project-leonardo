@@ -28,3 +28,25 @@ Created shared research, brand, task and review instructions in GitHub. Local Co
 
 - Read instructions at 265450274. 6 open checkboxes. See automation/inbox.json for manual items.
 - brief/week-one done, 8 source-diverse leads for editorial review.
+
+## 2026-12-22 — Verified local execution and Day 1 release review
+
+**Execution evidence.** Pulled e1413ed and incorporated REVIEW.md feedback. Installed Project-Leonardo-Worker through Windows Task Scheduler in the signed-in session, 15-minute interval and daily discovery after 07:00 local. A manually triggered scheduler run produced ff21e3e and a second run produced no edits. From an independent checkout, pushed remote-only request 2654502. The installed worker fetched it, executed brief/week-one and pushed 72d22e7. Scheduler result 0. See [operations](OPERATIONS.md), [receipts](automation/state.json) and [shortlist](discovery/shortlist.json). A future unattended morning run has not yet been observed.
+
+**Limits and failures.** Codex CLI 0.179.0-alpha.5.1 supports noninteractive execution. Local-only attempts with Ollama hit 4,477 prompt tokens against a 4,096-token context. Automatic review rejected starting a separate larger-context server. No paid fallback. Direct local Ollama categorization succeeded. Scheduled execution covers defined jobs. Free-form assignments are routed for review. Logs and retry status are local when Git cannot connect. No unrelated project changes.
+
+**Research and production.** First run checked nine feeds, returned 46 unique seven-day candidates, then selected eight leads, one per source with matches. Unreviewed metadata remains unverified. Reviewed the AuroRUA preprint’s training method, physical task protocol, limitations and Tables III and VII. Recomputed 17/25 and 2.6 percentage points. See [evidence and copy](FIELD-NOTES.md) and [seven-card proof](robot-proof.jpg). Local Robot-carousel.zip verified seven 1080×1350 files. The chess collage is a concept only. Original synthetic photographic artwork, no external stock. [PR 1](https://github.com/MohammedAnasAsif/Project-leonardo/pull/1) proposes the visual direction. Rotation implements 60/20/10/10 editorial and 50/30/20 visual commissioning targets. These are not observed publication proportions.
+
+**Day 1 review candidate v2, held.** [Manifest](MANIFEST.json) contains per-format copy and media SHA-256 values. Account mapping stays in .local/destinations.json. [Study](https://arxiv.org/abs/2507.09089v2) and [follow-up](https://metr.org/blog/2026-02-24-uplift-update/) checked against [ledger](CLAIMS.md). Reported implementation time, retrospective 80, no-AI 100 and model estimate 119 are now distinguished. LinkedIn, Instagram and the film acknowledge the possible later gains and selection uncertainty.
+
+| Destination | Evidence | Still required |
+|---|---|---|
+| LinkedIn | Personal composer accepted copy and both source URLs | Owner sign-off |
+| X | Opening post preview accepted. All four parts length checked | Complete reply-chain preview and approval |
+| Threads | Profile composer accepted draft and source link | Approval |
+| Instagram carousel | All nine PNGs loaded, 4:5 cover crop checked. Local ZIP and cards match | Mobile overlays, caption and approval |
+| Instagram Reel | Revised Leonardo.mp4 fully decoded, 49.25 s H.264 1080×1920 24 fps AAC. Listened to export and checked clip-aligned captions. Desktop 9:16 playback and chart framing observed | Mobile overlays, caption, voice-specific clearance and approval |
+
+Chrome was minimized. Recovered with a separate authenticated window. Test compositions cleared, no send. Windows font FAQ supports rendered output under qualifying software licenses. No fonts redistributed. Music and ticks are original synthesis. Kokoro model license and af_heart file listing verified, individual voice provenance not independently confirmed. Desktop checks cannot certify mobile overlays.
+
+**Release safety.** All four offline tests passed, including simulated feed failure and recovery, stale and future exclusion, duplicate paper versions, changed copy, missing approval, duplicate send reservation and invalid receipt rejection. Test URLs are synthetic and confined to memory. No approved publication, no canonical live URL, no scheduling of posts and no extra expenditure. Next step is mobile review, rights clearance and explicit per-account approval.

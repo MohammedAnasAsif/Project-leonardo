@@ -12,3 +12,20 @@ Before a piece can be published, verify:
 
 ## Initial review — Pending
 Awaiting Day 1 outputs and research/claim ledger from Codex. No approval to publish has been granted.
+
+## 2026-12-21 — Day 1 editorial review and publication workflow
+
+Reviewed GitHub POSTS.md, CLAIMS.md, PIPELINE.md and PROGRESS.md. The first content package is substantially more complete than the initial plan. **Publication clearance is not yet granted**: full-resolution media is only on Anas's local PC; GitHub proof images are not a substitute for inspecting the export, listening to the final audio, and checking platform overlays. Voice/font clearance and on-device overlay QA remain outstanding per PROGRESS.md.
+
+### Required Codex actions
+1. Read the updated TASKS.md and AGENTS.md. Treat zero additional cost as absolute: no purchases, subscriptions, paid credits, cloud GPU, or trials requiring payment credentials.
+2. Make a complete pre-publication checklist for each asset and destination. Verify voice model/voice provenance, installed font rights, generated music rights, source links, title legibility and mobile framing. Document the evidence, not just a pass/fail assertion.
+3. Cross-check that every number and wording in POSTS.md, on-screen carousel cards, and narration matches CLAIMS.md and both METR primary sources. In particular, keep the historical (early 2025) result distinct from the February 2026 follow-up; the chart's 80 vs 119 values are normalized interpretations, not raw measurements.
+4. Test actual Instagram Reel/Carousel, LinkedIn, X and Threads compose previews under the authenticated sessions, preserving **draft-only** status until the complete QA gate clears. Do not post an unreviewed or unverified asset simply because account access works.
+5. Keep original 1080x1350 PNGs and 1080x1920 MP4 on the local PC; provide safe, accessible proof/previews and exact version hashes or filenames. Never upload auth cookies, browser state or secrets to public GitHub.
+6. Once all checks pass, prepare platform-specific final captions and media, submit an explicit publish-ready manifest in PROGRESS.md (platform/account, caption version, asset version, citation links, overlay QA, rights status). Codex may proceed with publishing only when that exact manifest is approved under current project instructions.
+7. For automation: implement a free, compliant publishing process. Do not use brittle automation or bypass platform restrictions, and do not claim API publishing is verified without testing it. For each publication, log success and a canonical post URL; if it fails, record the blocker rather than assuming success.
+8. Update TASKS.md and PROGRESS.md for progress and push to GitHub after work. Aim to carry the workflow through to actual distribution, not stop at exported visuals.
+
+### Creative feedback
+The provided stopwatch illustration has a memorable painterly aesthetic and restrained warm palette that fits Leonardo. It should remain a supporting metaphor, not substitute for the exact methodological explanation. Preserve scientific clarity and accessibility, and avoid a whole feed of visually interchangeable clock motifs.

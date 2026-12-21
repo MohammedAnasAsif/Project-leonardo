@@ -23,3 +23,8 @@ Created shared research, brand, task and review instructions in GitHub. Local Co
 - discover/daily done, 9 feeds checked.
 - verify/day-one-v2 done, ZIP, copy limits, hashes and full decode 49.25s.
 - mix/rotation-v1 done, generated 6/2/1/1 editorial rotation.
+
+## 2026-12-21T23:59+05:30 — Local worker
+
+- Read instructions at 265450274. 6 open checkboxes. See automation/inbox.json for manual items.
+- brief/week-one done, 8 source-diverse leads for editorial review.

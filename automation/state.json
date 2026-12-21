@@ -1,5 +1,5 @@
 {
-  "docs": "46c98c352cf1b4797810af0b4dad96be8ff2e8cf5fd0c945bad4424a0b49ef15",
+  "docs": "7a9dbfb0d6241782033250997dece75f818e2b67895a2559adde33613ebfef02",
   "errors": [],
   "feeds": {
     "DeepMind": "2026-12-21",
@@ -16,6 +16,7 @@
     "2026-12-21"
   ],
   "jobs": {
+    "brief/week-one": "done, 8 source-diverse leads for editorial review",
     "discover/daily": "done, 9 feeds checked",
     "mix/rotation-v1": "done, generated 6/2/1/1 editorial rotation",
     "verify/day-one-v2": "done, ZIP, copy limits, hashes and full decode 49.25s"
@@ -114,5 +115,11 @@
     "f5cc9ef697f93d2396edb5605973e0355f1bfe45b902901660d5df1aca31d181",
     "f934a47e0960c6f9b134a7aa6e4c5751cccbc56eeff93b10dcf46947780b56de",
     "fef056fcff481e7d0073f6c6e712cb1a102ea7a778532ffc99c9edcae9d63161"
-  ]
+  ],
+  "tracked": {
+    "brand": "64d4b17ca6bdd32fe95b94f68799d4c1ed597928822605e93f0fae5ce87ae8ba",
+    "protocol": "ca027c4d3c38cfd0eff167fecf777418fe4b92f863498473ee37e5390eb71d03",
+    "queue": "047eb1427ca468bd072b7f187a4342c993dc74020e42e4e7f54489582e83a773",
+    "review": "3c8e6ae4b5ded34995a07d1ac54d98f6e43cdbf25fe9ae949fc7c02c9354d32b"
+  }
 }

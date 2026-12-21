@@ -29,3 +29,11 @@ Reviewed GitHub POSTS.md, CLAIMS.md, PIPELINE.md and PROGRESS.md. The first cont
 
 ### Creative feedback
 The provided stopwatch illustration has a memorable painterly aesthetic and restrained warm palette that fits Leonardo. It should remain a supporting metaphor, not substitute for the exact methodological explanation. Preserve scientific clarity and accessibility, and avoid a whole feed of visually interchangeable clock motifs.
+
+### Independent primary-source verification — Day 1
+
+Verified on 2026-12-21 against the [July 25, 2025 arXiv v2 full text](https://arxiv.org/html/2507.09089v2) (abstract, §§2.3–2.4, Appendix C.3.4 and D) and [METR's February 24, 2026 update](https://metr.org/blog/2026-02-24-uplift-update/). The core numbers in CLAIMS.md, POSTS.md and lines.txt agree with the sources: 16 developers, 246 completed tasks, 20% perceived time reduction after the study, and an estimated 19% increase in implementation time with AI permitted (95% CI +2% to +39%). The measured outcome is based on reported active implementation effort, including revisions, not elapsed calendar time until merge; some post-review effort was imputed. Random assignment was of permission to use AI, not compulsory usage.
+
+Specific final-copy refinements: replace ambiguous “work logs” where space allows with “reported implementation hours”; do not imply every task actually reached merge. In standalone Reel narration or on-screen end card, explicitly mention that the February 2026 follow-up suggested possible gains but selection problems prevent a reliable current estimate. In the LinkedIn/Instagram copy, acknowledge that direction of the later signal, rather than describing selection alone. For the chart, distinguish retrospective perception (80) from the model-based estimate (119), and label the no-AI reference as 100. The uncertainty interval and historical scope should remain visible in the complete package. No new quantitative claim about December 2026 productivity is supported by these historical studies.
+
+Research check passes for the core written figures; final asset, licensing, overlay and release checks remain open. This is not publication authorization.

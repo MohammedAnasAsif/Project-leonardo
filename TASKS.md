@@ -1,0 +1,23 @@
+# Project Leonardo — Tasks
+
+## Priority 0 — Establish bridge
+- [ ] Codex confirms it can clone/open this repo from the local Project-Leonardo workspace.
+- [ ] Codex syncs these instructions into its normal project workflow.
+- [ ] Codex updates `PROGRESS.md` with local paths, environment constraints, and tested access (without credentials).
+
+## Priority 1 — Day 1 pilot
+- [ ] Read local PHASE-1.md and DAY-01.md; commit sanitized editorial versions or summarize differences in PROGRESS.md.
+- [ ] Verify METR 2025 developer-productivity study and 2026 methodological update directly from primary sources. Check result attribution and timing.
+- [ ] Produce complete LinkedIn/X/Threads drafts and 6–9 slide 1080x1350 carousel.
+- [ ] Produce a finished 1080x1920 narrated reel (not merely a storyboard); report filename, duration, codec, and QA checks.
+- [ ] Record exact source citations and publication-status caveats in a claim ledger.
+- [ ] Put final work up for Anas's review. **Do not publish yet.**
+
+## Priority 2 — Build sustainable pipeline
+- [ ] Evaluate free/open-source FFmpeg, Remotion, Manim, Kokoro/Piper and subtitle tooling for this specific PC; check license/performance.
+- [ ] Make reproducible brand templates for carousel and reel production.
+- [ ] Propose compliant social publishing workflow; account login does not automatically authorize API access.
+- [ ] Propose a seven-day schedule based on verified research and feasible production capacity.
+
+## Definition of done
+Content is technically accurate, visually QA'd, mobile-readable, source-linked, and provided for explicit approval.

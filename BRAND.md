@@ -23,3 +23,6 @@ No invented expertise/experiences, benchmarks, quotes, peer-review status, or dr
 
 ## Research verification
 Prefer primary publications: major research labs, independent labs, universities, arXiv, conference proceedings. Inspect full papers and methodological supplements where available, sample sizes, definitions, evaluation settings, baselines, effect sizes, confidence intervals, confounders, restrictions, and later corrections. State whether a paper is a preprint. Source each factual claim.
+
+## Issue direction and commissioning mix
+Across each ten commissioned stories use five photographic collages, three painterly illustrations and two scientific graphics. Count the lead image once per story. Supporting diagrams always follow the research. Pair cinematic photographic lighting with framed inset prints, scattered minimal type on a grid, warm muted pigments and light film grain. Pinterest is a layout reference only. Keep a record of original artwork or documented free commercial rights. Label synthetic photography as illustrative. No invented evidence or spending.

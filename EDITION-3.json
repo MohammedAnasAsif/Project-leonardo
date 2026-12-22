@@ -1,0 +1,82 @@
+{
+  "metr-linkedin": {
+    "destination": "linkedin",
+    "copy": "A coding assistant can produce a patch in seconds. How much time did it save by the time the patch was ready to merge?\n\nIn early 2025, METR studied 16 experienced open-source developers doing 246 tasks in familiar projects. Researchers randomly assigned which tasks allowed AI. Developers reported time spent on implementation, including revisions after review.\n\nAfter the trial, the developers estimated that AI had cut their time by 20%. METR’s analysis of reported hours estimated a 19% increase instead. The 95% confidence interval ranged from 2% to 39% longer.\n\nA later study suggested possible gains, but the size of the effect is uncertain. In February 2026, METR described how developers could decline to participate or leave out tasks where they especially wanted AI. That can hide some of the benefit.\n\nFor engineering teams, I’d keep two columns in a pilot. In one, record the time people expect to save. In the other, track work through review and rework. Check defect rates alongside both before changing delivery estimates.\n\nBecker, Rush, Barnes & Rein, July 2025 preprint https://arxiv.org/abs/2507.09089v2\nMETR’s follow-up https://metr.org/blog/2026-02-24-uplift-update/",
+    "media": {},
+    "revision": "f4173f3915694989218ae76ec68d02e752ded663cbfbaac9aa3e74d4954a84f8"
+  },
+  "metr-x": {
+    "destination": "x",
+    "copy": "1/ Can developers tell how much time AI saves? After a 2025 experiment they estimated a 20% time saving. The researchers estimated a 19% increase in time from the developers’ reported implementation hours. https://arxiv.org/abs/2507.09089v2\n\n2/ METR randomly allowed or disallowed AI across 246 tasks. The 16 developers worked on familiar open-source projects. Their reported implementation time included revisions after review. The estimated increase had a wide 95% confidence interval of 2% to 39%.\n\n3/ A later experiment exposed a sampling problem. If you rely on AI, would you volunteer to give it up for some tasks? METR says that selection makes the size of any current gains hard to estimate. https://metr.org/blog/2026-02-24-uplift-update/\n\n4/ A practical test for a team today — record expected time savings before starting. Compare similar work with and without AI through review. Check defects too. A quicker first draft is only part of the calculation.",
+    "media": {},
+    "revision": "df2d4f12f2819c551d24dc1237829d12d87d2c9028f0e588b1a3938241baafaa"
+  },
+  "metr-threads": {
+    "destination": "threads",
+    "copy": "I keep coming back to the gap between finishing a first draft and getting a change through review.\n\nIn a 2025 trial, 16 developers thought AI saved them 20% of their time. METR estimated 19% longer from their reported hours across 246 tasks. That’s one group using earlier tools.\n\nIf you’ve tried timing this, where did you stop the clock?\n\nhttps://arxiv.org/abs/2507.09089v2",
+    "media": {},
+    "revision": "d7f2e943d00d8d4c8e60f9eb0467e015f6427931aeec09247f8d730bc88b5252"
+  },
+  "auro-linkedin": {
+    "destination": "linkedin",
+    "copy": "When a robot misses the tray, which part of the task should it practice again?\n\nIn a December preprint, the AuroRUA team tried rewinding a simulation to the decision that likely caused the failure. A second model inspected the sequence and suggested a correction. Successful retries became training examples, with the hints removed.\n\nThe most useful comparison for me is in Table III. Replaying failures reached 78.3% on LIBERO-PRO. Adding guidance reached 80.9%. That 2.6-point difference is worth investigating. The table doesn’t give an uncertainty interval.\n\nA physical arm also completed 17 of 25 trials across five tasks. That tests the whole system. It leaves an important engineering question open. How much of the benefit survives when you can’t restore the scene?\n\nLi et al., December 18, 2026 preprint https://arxiv.org/abs/2612.31345v1",
+    "media": {},
+    "revision": "0a584ef6f908027957ed16be736e2613ef053f97bd3d90b461ed3603b09f75e9"
+  },
+  "auro-x": {
+    "destination": "x",
+    "copy": "1/ A failed robot grasp can start with a bad estimate several steps earlier. AuroRUA trains on second attempts in simulation, starting near the suspected mistake. https://arxiv.org/abs/2612.31345v1\n\n2/ An audit model can see hidden simulator state and video. It guides the retry. If the retry works, the hint comes out before training. That distinction matters when asking what the robot can do on its own.\n\n3/ Table III reports 78.3% with failure replay and 80.9% with reflection on LIBERO-PRO. The separate physical single-arm test had 17 successes in 25 trials. There’s no physical rewind button. Both results need their own context.",
+    "media": {},
+    "revision": "0e639dbcabeec52b6c8885f348f4ae9e3a80a2e09c877ddfd93e65fd046e0ec3"
+  },
+  "auro-threads": {
+    "destination": "threads",
+    "copy": "If you could replay just one decision from a failed attempt, how would you pick it? The AuroRUA team gave an audit model a view of the simulator that the robot normally lacks. Their December preprint makes a good case for studying how we choose what to retry. https://arxiv.org/abs/2612.31345v1",
+    "media": {},
+    "revision": "0a2d23fca1ea89780f32a4a5c35af420faa8e8bfadbc38982291556520db6a90"
+  },
+  "metr-carousel": {
+    "destination": "carousel",
+    "copy": "Did AI save time? In this early 2025 trial, the developers’ impressions and the time they reported pointed in opposite directions. The chart sets time without AI to 100. The bars show relative time, not minutes.\n\nA later experiment hinted at gains, but selection complicates the estimate. Developers who benefit most might avoid giving up their tools. This case can’t tell us how much time today’s tools save.\n\nMeasuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\nJoel Becker, Nate Rush, Elizabeth Barnes and David Rein · July 2025 preprint\nhttps://arxiv.org/abs/2507.09089v2\nMETR · February 24, 2026\nhttps://metr.org/blog/2026-02-24-uplift-update/\n\nImages are AI illustrations.",
+    "media": {
+      "metr/01.png": "6a63e18632d0361c13362ed84fd66f88717c192462d98d955952f05d6b16fa0c",
+      "metr/02.png": "82ac87c96076e9a7bc89363413e088f90bc02a5b579663ac986431384fe239ba",
+      "metr/03.png": "16f6d5e28b9230239ae417cd137d7af50fe3833e7016c702ac8d56556be7bca7",
+      "metr/04.png": "40b49d32cdcbdb4ec5c27ec687355d7935c0047318254a2f05016372d294b350",
+      "metr/05.png": "b5fa9712f89acf304a82c96ac3d7331c491cf95ac7e853d29a94d2dd34edac7c",
+      "metr/06.png": "38f41e3582c1dee27f92bd67a700b5ba97cfe90711196134b4aacf137b9fbd71",
+      "metr/07.png": "2daa01fad5c68a664f798bff7f59f05bcdae9f9c3cff2532c5f5b10304b4c072"
+    },
+    "revision": "937e68489814abbf33046049b23bac1a86f4429db2204a7c2b307969425b57ce"
+  },
+  "auro-carousel": {
+    "destination": "carousel",
+    "copy": "A robot drops a carton. Did the mistake happen at release, or when it first located the tray?\n\nThe AuroRUA researchers tried recovering from the earlier decision in simulation. They kept successful retries and removed the hints from the training examples. In a separate physical test, the single arm completed 17 of 25 attempts. Those trials involved five specific tasks, judged by an operator under time limits. They tell us about the system as a whole.\n\nLi, He, Jin, Hou and Pan · AuroRUA · December 18, 2026 preprint\nhttps://arxiv.org/abs/2612.31345v1\n\nImages are AI illustrations. The tray example is hypothetical. Figures use Tables III and VII.",
+    "media": {
+      "auro/01.png": "e2222fe2639f023c676fa17ad1529ae71de6e2b0bf3de8cffa5415f7cb8fd1dd",
+      "auro/02.png": "571e3739b1b92b641d57962a4aa3f9faa06584b9e074fd87f4bcb7f1a57c5244",
+      "auro/03.png": "4708c121a6c687957f40be53bf447dd6aaaaabcffe485d683e78304d48502aa1",
+      "auro/04.png": "166f8fe90fcd0ddca25e9d0805cee5a3132757b6ea26336a5c3f785ab4ecd984",
+      "auro/05.png": "8060e1f4912195c4123115c8516188f0c99ab947074a601621bfc43af5b5ecf2",
+      "auro/06.png": "accae0627bc49c665eb7e268dc4115959fb205d2456c28c7b9b6860d98361f39",
+      "auro/07.png": "f2bcb133fa5271c3d6db9923dcdd71acf56f161f6e9f5b9a057d93a341e3df67"
+    },
+    "revision": "d0bff33c58fc8fe6213006de11e78666474617129a64d50363cb10e30be54adc"
+  },
+  "metr-music": {
+    "destination": "reel",
+    "copy": "Did AI save time? In this early 2025 trial, the developers’ impressions and the time they reported pointed in opposite directions. The chart sets time without AI to 100. The bars show relative time, not minutes.\n\nA later experiment hinted at gains, but selection complicates the estimate. Developers who benefit most might avoid giving up their tools. This case can’t tell us how much time today’s tools save.\n\nMeasuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\nJoel Becker, Nate Rush, Elizabeth Barnes and David Rein · July 2025 preprint\nhttps://arxiv.org/abs/2507.09089v2\nMETR · February 24, 2026\nhttps://metr.org/blog/2026-02-24-uplift-update/\n\nAI-generated imagery and original score.",
+    "media": {
+      "music.mp4": "50c02dc4ed954ca90fd0f8cc7f664078d784115c5b68f6a4d504ab9cff74c11f"
+    },
+    "revision": "b26d73778c0ddc02e80e95c9c68f525d3acd6b452857acdfda22c0b9ea5ed260"
+  },
+  "metr-narrated": {
+    "destination": "reel",
+    "copy": "Did AI save time? In this early 2025 trial, the developers’ impressions and the time they reported pointed in opposite directions. The chart sets time without AI to 100. The bars show relative time, not minutes.\n\nA later experiment hinted at gains, but selection complicates the estimate. Developers who benefit most might avoid giving up their tools. This case can’t tell us how much time today’s tools save.\n\nMeasuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\nJoel Becker, Nate Rush, Elizabeth Barnes and David Rein · July 2025 preprint\nhttps://arxiv.org/abs/2507.09089v2\nMETR · February 24, 2026\nhttps://metr.org/blog/2026-02-24-uplift-update/\n\nAI-generated imagery and original score. Synthetic narration.",
+    "media": {
+      "narrated.mp4": "8b5c26b16a0349efee5cdd73b4924555e0b45c643af6a10f406d261b665cb0eb"
+    },
+    "revision": "8ef0f821df00fb6a7e60b746d496fef1627d191a786406ad7898c8936d33a0f7"
+  }
+}

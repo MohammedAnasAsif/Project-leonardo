@@ -8,7 +8,7 @@ LOCAL=Path('.local')
 ROOT=Path.cwd()
 REPO='https://github.com/MohammedAnasAsif/Project-leonardo.git'
 def git(*args,body=None):
- p=subprocess.run([cfg['git'],'-c','user.name=Leonardo Worker','-c','user.email=worker@localhost',*args],input=body,capture_output=True,timeout=100,creationflags=subprocess.CREATE_NO_WINDOW)
+ p=subprocess.run([cfg['git'],'-c','user.name=Leonardo Worker','-c','user.email=worker@localhost',*args],input=body,capture_output=True,timeout=240 if args[0]=='push' else 100,creationflags=subprocess.CREATE_NO_WINDOW)
  if p.returncode:raise RuntimeError(args[0]+' failed '+p.stderr.decode(errors='replace')[:250])
  return p.stdout.decode('utf8').strip()
 def publish_report(head,files):
@@ -23,7 +23,11 @@ def publish_report(head,files):
    git('update-index','--add','--cacheinfo','100644',sha,name)
   commit=git('commit-tree',git('write-tree'),'-p',head,'-m','Leonardo daily discovery and queue results')
  finally:os.environ.pop('GIT_INDEX_FILE')
- git('push','origin',commit+':refs/heads/main')
+ try:
+  git('push','origin',commit+':refs/heads/main')
+ except subprocess.TimeoutExpired:
+  logging.warning('Push timed out. Checking remote before retry.')
+  if git('ls-remote','origin','refs/heads/main').split()[0]!=commit:raise
  git('merge','--ff-only',commit)
 def shortlist(rows):
  # Diversify sources within freshness buckets. Never promote metadata to verified claims.

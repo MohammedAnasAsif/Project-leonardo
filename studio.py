@@ -31,10 +31,24 @@ def paper(dark=False,total=7):
  typeat(884,1262,f'{i:02} / {total:02}',30,'consolab',bottom=1320)
 def photo(which,x,y,w,h,frame=0):
  # FFmpeg places the relevant region of the four-print contact sheet in a print box.
- path=out/f'piece-{sha(art)[:10]}-{which}-{w}-{h}.jpg'
+ cache=L/'print-cache'
+ cache.mkdir(exist_ok=True)
+ path=cache/f'piece-{sha(art)}-{which}-{w}-{h}.jpg'
+ if path.is_file():
+  try:
+   with Image.open(path) as test:
+    test.load()
+    if test.size!=(w,h):raise ValueError()
+  except (OSError,ValueError):path.unlink()
+
  if not path.exists():
   cmd=f'crop=iw/2-10:ih/2-10:{which%2}*iw/2+5:{which//2}*ih/2+5,scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}'
-  subprocess.run([ff,'-loglevel','error','-y','-i',art,'-vf',cmd,'-frames:v','1','-q:v','1',path],timeout=35,check=True,creationflags=subprocess.CREATE_NO_WINDOW)
+  tmp=path.with_suffix(f'.{os.getpid()}.jpg')
+  subprocess.run([ff,'-threads','1','-filter_threads','1','-loglevel','error','-y','-i',art,'-vf',cmd,'-frames:v','1','-q:v','1',tmp],timeout=120,check=True,creationflags=subprocess.CREATE_NO_WINDOW)
+  with Image.open(tmp) as test:
+   test.load()
+   if test.size!=(w,h):raise ValueError('Bad print dimensions')
+  os.replace(tmp,path)
  if frame:
   d.rectangle((x-frame+7,y-frame+8,x+w+frame+7,y+h+frame+8),'#443624')
   d.rectangle((x-frame,y-frame,x+w+frame,y+h+frame),'#fff7ee')

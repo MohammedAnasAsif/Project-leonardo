@@ -14,7 +14,7 @@
 - [x] Put final work up for Anas's review. **Do not publish yet.**
 
 ## Priority 2 — Build sustainable pipeline
-- [ ] Evaluate free/open-source FFmpeg, Remotion, Manim, Kokoro/Piper and subtitle tooling for this specific PC; check license/performance.
+- [x] Evaluate free/open-source FFmpeg, Remotion, Manim, Kokoro/Piper and subtitle tooling for this specific PC; check license/performance.
 - [x] Make reproducible brand templates for carousel and reel production.
 - [x] Propose compliant social publishing workflow; account login does not automatically authorize API access.
 - [x] Propose a seven-day schedule based on verified research and feasible production capacity.
@@ -27,10 +27,19 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
 - [x] run:discover daily
 - [x] run:verify day-one-v2
 - [x] run:mix rotation-v1
-- [ ] Verify voice-specific rights, mobile overlay and full X thread previews, account selection and owner approval for the exact release.
+- [ ] Verify voice-specific rights, mobile overlays, account selection and owner approval for the exact release.
 - [x] run:brief week-one
 
 ## Priority — Visual redesign after merged brand PR
-- [ ] Redesign both existing METR and AuroRUA carousels using merged BRAND.md photographic editorial collage direction: cinematic original or commercially cleared imagery, framed insets, muted warm palette, subtle grain, expressive but legible typography. Preserve verified claims and readable charts. Provide new contact sheets and exact asset hashes; inspect full-size and mobile previews before requesting approval.
-- [ ] Review today's discovery shortlist and indexed arXiv paper 2612.31368 against primary full text before commissioning; metadata is not verified evidence.
-- [ ] Resolve release gates independently per destination; no publishing without exact approval. Report blockers and actual progress. No extra expenditure.
+- [x] Redesign both existing METR and AuroRUA carousels using merged BRAND.md photographic editorial collage direction: cinematic original or commercially cleared imagery, framed insets, muted warm palette, subtle grain, expressive but legible typography. Preserve verified claims and readable charts. Provide new contact sheets and exact asset hashes; inspect full-size and mobile previews before requesting approval.
+- [x] Review today's discovery shortlist and indexed arXiv paper 2612.31368 against primary full text before commissioning; metadata is not verified evidence.
+- [x] Resolve release gates independently per destination; no publishing without exact approval. Report blockers and actual progress. No extra expenditure.
+
+## December 22 · Release handoff
+
+- [x] Render paired covers and 14 slides. Package slide hashes, mobile proofs and per-platform copy.
+- [x] Test the four-part METR X thread in the native composer and discard it.
+- [x] Create a voice-free Reel alternative and a matching narrated cut.
+- [x] Connect the local studio to the GitHub brief queue and validate ZIP contents.
+- [ ] Approve individual text posts by account and revision. Complete final native media and mobile checks before any visual publication.
+- [ ] Keep narrated cut on hold until af_heart rights are clear. The score-only edition has no voice dependency.

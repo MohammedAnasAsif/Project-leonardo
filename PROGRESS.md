@@ -69,3 +69,18 @@ Chrome was minimized. Recovered with a separate authenticated window. Test compo
 
 - render/art-355b491189 retry TimeoutExpired.
 - render/brief-commerce-v1 done, review only. Local .local/builds/job-brief-commerce-v1 and proofs/brief-commerce-v1.json.
+
+## 2026-12-22 — Edition 3 · Review requested
+
+Read the five project control files after the main sync. Replaced both carousel candidates with seven 1080 × 1350 cards each. Original synthetic photographs are illustrative. Contact sheets, original full-size samples, numerical labels, margins and source slides were checked. Every PNG was decoded and matched against its ZIP digest. No third-party photo imports or font distribution. Prior edition retained.
+
+- Review [METR](metr-ed3.jpg), [AuroRUA](auro-ed3.jpg), [Reel](reel-ed3.jpg) and [exact copy and file hashes](EDITION-3.json). Original media stays in .local/edition3 under metr.zip, auro.zip, music.mp4 and narrated.mp4. Never post both video variants.
+- Both 49.25 s Reel cuts use the new METR opening and the established charts and captions. Full decode succeeded. Sampled video frames and opening audio checked. The music-only cut uses the original synthesized score. Kokoro lists af_heart, but I could not establish voice-specific rights. Narrated option held independently.
+- All four METR X texts matched the native composer on the existing account. Discarded the temporary thread. Earlier LinkedIn and Threads previews remain applicable to the unchanged METR text. New Instagram exports require fresh interface and mobile overlay checks. They have not been uploaded for publication. AuroRUA copy is ready for native preview. The private account map stays on the PC.
+- [December 22 desk review](RESEARCH-DEC22.md) documents the four leads, 22-page commerce preprint, Table V and scope limits. Its separate illustrated proof is an editorial draft only. The proceedings DOI was unavailable through the reader.
+- [Creative workflow](CREATIVE-BRIDGE.md) accepts declarative briefs and recognizes supported paired redesign requests. No arbitrary code or publishing from GitHub. First run hit a 35 s FFmpeg timeout and a 100 s push timeout. Updated the renderer to validate cache entries, atomically replace incomplete prints, restrict decoder threads and retry with longer timeouts. Check origin before retrying any ambiguous push.
+- Eight offline tests passed, including eligibility checks across ten candidates, tamper-sensitive hashes, approval denial, duplicate reservations, source retry and brief validation. No posts sent or scheduled. No public URLs, no new expenditure. Owner approval required per exact account and asset.
+
+The automatic run produced a separate commerce proof at 9eb59f8. Recovery rebuilt both carousels and all 14 hashes matched the manually inspected exports. The revised worker allows longer Git push latency and checks the remote head on a timeout. Cached source pieces are validated before reuse.
+
+Tool decision for this PC — the tested pipeline uses CPU-based FFmpeg, Pillow, Kokoro and direct caption timing. The local Python environment lacks Manim, Piper and Whisper. Remotion is absent from Node. The MIT-licensed animation and transcription options are unnecessary for this release. Piper has a GPL engine and independent voice licenses. Remotion has team-dependent terms. No new packages, comparative speed claims or license commitments. See PIPELINE.md for source links.

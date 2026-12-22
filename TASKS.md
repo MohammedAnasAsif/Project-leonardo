@@ -29,3 +29,8 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
 - [x] run:mix rotation-v1
 - [ ] Verify voice-specific rights, mobile overlay and full X thread previews, account selection and owner approval for the exact release.
 - [x] run:brief week-one
+
+## Priority — Visual redesign after merged brand PR
+- [ ] Redesign both existing METR and AuroRUA carousels using merged BRAND.md photographic editorial collage direction: cinematic original or commercially cleared imagery, framed insets, muted warm palette, subtle grain, expressive but legible typography. Preserve verified claims and readable charts. Provide new contact sheets and exact asset hashes; inspect full-size and mobile previews before requesting approval.
+- [ ] Review today's discovery shortlist and indexed arXiv paper 2612.31368 against primary full text before commissioning; metadata is not verified evidence.
+- [ ] Resolve release gates independently per destination; no publishing without exact approval. Report blockers and actual progress. No extra expenditure.

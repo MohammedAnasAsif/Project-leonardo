@@ -10,5 +10,9 @@
   {
     "task": "Keep narrated cut on hold until af_heart rights are clear. The score-only edition has no voice dependency.",
     "route": "review"
+  },
+  {
+    "task": "Obtain physical phone and native platform checks for these versions. Keep commerce v1 retired. Review v2 before distribution.",
+    "route": "review"
   }
 ]

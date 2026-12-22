@@ -43,3 +43,9 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
 - [x] Connect the local studio to the GitHub brief queue and validate ZIP contents.
 - [ ] Approve individual text posts by account and revision. Complete final native media and mobile checks before any visual publication.
 - [ ] Keep narrated cut on hold until af_heart rights are clear. The score-only edition has no voice dependency.
+
+## December 22 · 21:35 review follow-up
+
+- [x] Correct the painterly commerce cards, add guided outcomes and per-claim evidence, inspect seven full-size slides and scaled proofs.
+- [x] Reconcile the interrupted paired build and verify the two complete archives, input tracking and approval invalidation.
+- [ ] Obtain physical phone and native platform checks for these versions. Keep commerce v1 retired. Review v2 before distribution.

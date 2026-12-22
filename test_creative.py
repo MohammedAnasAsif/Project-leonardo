@@ -23,3 +23,32 @@ class Creative(unittest.TestCase):
     self.assertEqual(len(z.namelist()),7)
     for path,sha in rows.items():self.assertEqual(release.digest(z.read(path)),sha)
 if __name__=='__main__':unittest.main()
+
+class Recovery(unittest.TestCase):
+ def test_inputs(self):
+  label='brief-commerce-v2'
+  src=Path('briefs/'+label+'.json').read_text()
+  a=creative.fingerprint(label,lambda _:src)
+  self.assertEqual(a,creative.fingerprint(label,lambda _:src))
+  self.assertNotEqual(a,creative.fingerprint(label,lambda _:src.replace('AI shopping','Online shopping')))
+ def test_partial(self):
+  import tempfile
+  from unittest.mock import patch
+  with tempfile.TemporaryDirectory(dir='.local') as d,patch.object(creative.s,'L',Path(d)):
+   folder=Path(d)/'builds/job-art-test'
+   folder.mkdir(parents=True)
+   for name in ['metr.zip','metr.jpg','auro.jpg']:(folder/name).write_bytes(b'a')
+   with self.assertRaises(FileNotFoundError):creative.artifacts('art-test')
+   p=folder/'auro.zip'
+   p.write_bytes(b'b')
+   record=creative.artifacts('art-test')
+   self.assertTrue(creative.intact('art-test',record))
+   p.unlink()
+   self.assertFalse(creative.intact('art-test',record))
+   p.write_bytes(b'c')
+   self.assertFalse(creative.intact('art-test',record))
+ def test_old_approval(self):
+  m,d,a,t=edition_gate.prepare(Path('.local/edition3'),'metr-linkedin')
+  m['media']['revised']='changed'
+  with self.assertRaises(PermissionError):
+   release.reserve(sqlite3.connect(':memory:'),m,d,a,dict(version=t,account=a,owner=True,rights=True,preview=True))

@@ -95,3 +95,12 @@ Tool decision for this PC — the tested pipeline uses CPU-based FFmpeg, Pillow,
 - render/brief-commerce-v2 done, review only. Local .local/builds/job-brief-commerce-v2 and proofs/brief-commerce-v2.json.
 - Verified art-355b491189 input 90f37bc91b62.
 - render/art-355b491189 done, review only. Local .local/builds/job-art-355b491189 and proofs/art-355b491189.json.
+
+## December 22 · Review remediation
+
+Task Scheduler started the installed worker at 21:42:59 IST and completed at 21:45:07 with result 0. Commit b7a85b5 contains the three proof images and slide hashes. The paired job matches all 14 reviewed edition 3 digests. The previous FFmpeg timeout was the upper-left crop of the 1254 × 1254 METR sheet to 936 × 274. No explanatory stderr or resource sample was retained. A fresh-cache, one-thread run took 1.219 s with the revised 120 s bound. A concurrent Git update rejected an earlier push. The new poll recovered without overwriting remote work.
+
+Eleven tests passed, including edited brief, partial artifact set, missing and changed archive, stale approval, and release controls. See RESEARCH-DEC22.md for issue 04 evidence and disclosure. All seven commerce v2 cards inspected individually and on the 270 px contact sheet. Physical device and native previews remain open.
+
+Private playable master on this PC at .local/edition3/music.mp4 (SHA-256 50c02dc4ed954ca90fd0f8cc7f664078d784115c5b68f6a4d504ab9cff74c11f). Full decode passed. Original instrumental audio, opening auditioned. Burned text visible in reel-ed3.jpg at 00:02 cover, 00:26 estimates, 00:42 selection caveat and 00:46 attribution. No external video upload or social release. Voice rights remain open for the separate narration.
+Repeat scheduled invocation 21:45:37 to 21:46:03 IST returned 0 and logged no changes at b7a85b5. No duplicate commit.

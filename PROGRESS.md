@@ -54,3 +54,9 @@ Chrome was minimized. Recovered with a separate authenticated window. Test compo
 ## 2026-12-22T00:03+05:30 — Local worker
 
 - Read instructions at 567ac9f76. 2 open checkboxes. See automation/inbox.json for manual items.
+
+## 2026-12-22T08:59+05:30 — Local worker
+
+- Read instructions at cdd5d2961. 2 open checkboxes. See automation/inbox.json for manual items.
+- 13 new unverified leads in discovery/2026-12-22.json.
+- Indexed 22 PDF pages locally for https://arxiv.org/abs/2612.31368. Full editorial reading and verification pending.

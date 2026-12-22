@@ -88,3 +88,10 @@ Tool decision for this PC — the tested pipeline uses CPU-based FFmpeg, Pillow,
 ## 2026-12-22T21:40+05:30 — Local worker
 
 - Read instructions at 991e01182. 3 open checkboxes. See automation/inbox.json for manual items.
+
+## 2026-12-22T21:43+05:30 — Local worker
+
+- Verified brief-commerce-v2 input 6fe0eac4f03c.
+- render/brief-commerce-v2 done, review only. Local .local/builds/job-brief-commerce-v2 and proofs/brief-commerce-v2.json.
+- Verified art-355b491189 input 90f37bc91b62.
+- render/art-355b491189 done, review only. Local .local/builds/job-art-355b491189 and proofs/art-355b491189.json.

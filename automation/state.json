@@ -20,11 +20,30 @@
     "brief/week-one": "done, 8 source-diverse leads for editorial review",
     "discover/daily": "done, 9 feeds checked",
     "mix/rotation-v1": "done, generated 6/2/1/1 editorial rotation",
-    "render/art-355b491189": "retry TimeoutExpired",
+    "render/art-355b491189": "done, review only. Local .local/builds/job-art-355b491189 and proofs/art-355b491189.json",
     "render/brief-commerce-v1": "done, review only. Local .local/builds/job-brief-commerce-v1 and proofs/brief-commerce-v1.json",
+    "render/brief-commerce-v2": "done, review only. Local .local/builds/job-brief-commerce-v2 and proofs/brief-commerce-v2.json",
     "verify/day-one-v2": "done, ZIP, copy limits, hashes and full decode 49.25s"
   },
   "papers": {},
+  "renders": {
+    "art-355b491189": {
+      "files": {
+        "auro.jpg": "477d7153f27438f892e60c0de7ab556bd86f8dd991b241566dca89be9502a620",
+        "auro.zip": "eb4085cbf2c1bd509818d09e0cad5c44046444e4531f9bc00b7a95c3065e1295",
+        "metr.jpg": "963804a8d3dc51fa4dbdcc3efe034aaeef2492dd3970cd973f4c2457f45ddf57",
+        "metr.zip": "ae8ca86e66d18c6590a6bf4c862f1ab3e9b10aa6663896498992c3f711af62a4"
+      },
+      "input": "90f37bc91b626fcef5fdb13681e0cec264f028fd0ce1fa5ebe7cc491f221c23f"
+    },
+    "brief-commerce-v2": {
+      "files": {
+        "custom.jpg": "f806eaa77b760689949da2ae76cc30c077047ddf4f775ed2a0b8af161b119e97",
+        "custom.zip": "985873b7ac9f9f27ebfe44750137bf7f3cc5afd239214221e9a90f320ce33070"
+      },
+      "input": "6fe0eac4f03c804b2617d61fbf6f04f143342ca2f474f46df7cd32e5f974b6f5"
+    }
+  },
   "seen": [
     "00aa0b4a27f446c4e39e257453f9ab6f48be7a74773c459a0ce738ef434bc9cf",
     "00d617390c5b3607d7d647e04d1674d12234bb6a02d71c15229df9a26371a1c3",

@@ -84,3 +84,7 @@ Read the five project control files after the main sync. Replaced both carousel 
 The automatic run produced a separate commerce proof at 9eb59f8. Recovery rebuilt both carousels and all 14 hashes matched the manually inspected exports. The revised worker allows longer Git push latency and checks the remote head on a timeout. Cached source pieces are validated before reuse.
 
 Tool decision for this PC — the tested pipeline uses CPU-based FFmpeg, Pillow, Kokoro and direct caption timing. The local Python environment lacks Manim, Piper and Whisper. Remotion is absent from Node. The MIT-licensed animation and transcription options are unnecessary for this release. Piper has a GPL engine and independent voice licenses. Remotion has team-dependent terms. No new packages, comparative speed claims or license commitments. See PIPELINE.md for source links.
+
+## 2026-12-22T21:40+05:30 — Local worker
+
+- Read instructions at 991e01182. 3 open checkboxes. See automation/inbox.json for manual items.

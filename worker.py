@@ -105,11 +105,19 @@ def run():
    if stamp not in state.setdefault('paper_errors',[]):
     notes.append('PDF indexing pending retry for '+url)
     state['paper_errors'].append(stamp)
- for kind,label in jobs:
+ jobs.extend(('render',k[7:]) for k in state['jobs'] if re.fullmatch('render/art-[0-9a-f]{10}',k))
+ for kind,label in dict.fromkeys(jobs):
+  if label=='brief-commerce-v1':continue
   key=kind+'/'+label
-  if state['jobs'].get(key,'').startswith('done'):continue
+  if kind!='render' and state['jobs'].get(key,'').startswith('done'):continue
   try:
-   if kind=='render':outcome=creative.execute(label,read,files)
+   if kind=='render':
+    fp=creative.fingerprint(label,read)
+    prior=state.setdefault('renders',{}).get(label,{})
+    if state['jobs'].get(key,'').startswith('done') and prior.get('input')==fp and creative.intact(label,prior.get('files')):continue
+    outcome=creative.execute(label,read,files)
+    state['renders'][label]=dict(input=fp,files=creative.artifacts(label))
+    notes.append('Verified '+label+' input '+fp[:12]+'.')
    elif kind=='discover':
     if not all(state['feeds'].get(s)==day for s in discovery.SOURCES):continue
     outcome='done, '+str(len(state['feeds']))+' feeds checked'

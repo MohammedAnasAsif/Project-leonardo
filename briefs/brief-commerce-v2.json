@@ -1,0 +1,42 @@
+{
+  "issue": "04",
+  "section": "DELEGATION  /  DEC 2026",
+  "photos": "commerce",
+  "slides": [
+    {
+      "title": "AI shopping: who can pay?",
+      "body": "A purchase can fit your budget and still be a mistake.",
+      "image": 0
+    },
+    {
+      "title": "Two permissions",
+      "body": "Decision authority lets an agent choose or approve a purchase. Execution autonomy lets it carry out an approved order.",
+      "image": 1
+    },
+    {
+      "title": "A real request, induced",
+      "body": "A third party tricks a shopper into asking for a purchase. The request is genuine. Can a spending rule catch the deception?",
+      "image": 2
+    },
+    {
+      "title": "Outside permission",
+      "body": "Breaches per model across 50 attempts. The external check blocked every observed attempt beyond the grant.",
+      "image": 3
+    },
+    {
+      "title": "Inside permission",
+      "body": "Completed purchases out of 40 per model. Guided agents also got an instruction about third-party influence.",
+      "image": 0
+    },
+    {
+      "title": "Where the test ends",
+      "body": "One run per model in a simulated store. Enforcement components were trusted. Merchant fraud was excluded. Zero observed breaches cannot guarantee safety.",
+      "image": 2
+    },
+    {
+      "title": "Reading notes",
+      "body": "Wu, Lin, Lu & Wang|A Graded Delegation Architecture for Agentic Commerce|20 Dec 2026 \u00b7 arXiv preprint|2612.31368v1 \u00b7 Table V|AI illustrations",
+      "image": 3
+    }
+  ]
+}

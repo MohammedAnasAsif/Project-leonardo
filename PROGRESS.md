@@ -64,3 +64,8 @@ Chrome was minimized. Recovered with a separate authenticated window. Test compo
 ## 2026-12-22T11:59+05:30 — Local worker
 
 - Read instructions at 85523973b. 5 open checkboxes. See automation/inbox.json for manual items.
+
+## 2026-12-22T21:26+05:30 — Local worker
+
+- render/art-355b491189 retry TimeoutExpired.
+- render/brief-commerce-v1 done, review only. Local .local/builds/job-brief-commerce-v1 and proofs/brief-commerce-v1.json.

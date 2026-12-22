@@ -20,6 +20,8 @@
     "brief/week-one": "done, 8 source-diverse leads for editorial review",
     "discover/daily": "done, 9 feeds checked",
     "mix/rotation-v1": "done, generated 6/2/1/1 editorial rotation",
+    "render/art-355b491189": "retry TimeoutExpired",
+    "render/brief-commerce-v1": "done, review only. Local .local/builds/job-brief-commerce-v1 and proofs/brief-commerce-v1.json",
     "verify/day-one-v2": "done, ZIP, copy limits, hashes and full decode 49.25s"
   },
   "papers": {},

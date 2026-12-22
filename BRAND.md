@@ -26,3 +26,6 @@ Prefer primary publications: major research labs, independent labs, universities
 
 ## Issue direction and commissioning mix
 Across each ten commissioned stories use five photographic collages, three painterly illustrations and two scientific graphics. Count the lead image once per story. Supporting diagrams always follow the research. Pair cinematic photographic lighting with framed inset prints, scattered minimal type on a grid, warm muted pigments and light film grain. Pinterest is a layout reference only. Keep a record of original artwork or documented free commercial rights. Label synthetic photography as illustrative. No invented evidence or spending.
+
+## Creator credit
+Use the exact name **Mohammed Anas Asif** as the closing creator credit on every carousel and Reel, replacing the standalone Leonardo end credit. Leonardo remains the publication identity elsewhere. Preserve source citations and AI disclosures. Revise existing unpublished assets, regenerate previews and hashes, and repeat affected QA and exact approval checks before release.

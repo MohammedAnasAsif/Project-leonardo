@@ -3,7 +3,7 @@ import os,sys,json,logging,subprocess,datetime,re,hashlib,msvcrt
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-import discovery,release,editor
+import discovery,release,editor,creative
 LOCAL=Path('.local')
 ROOT=Path.cwd()
 REPO='https://github.com/MohammedAnasAsif/Project-leonardo.git'
@@ -19,7 +19,7 @@ def publish_report(head,files):
  try:
   git('read-tree',head)
   for name,s in files.items():
-   sha=git('hash-object','-w','--stdin',body=s.encode('utf8'))
+   sha=git('hash-object','-w','--stdin',body=s if isinstance(s,bytes) else s.encode('utf8'))
    git('update-index','--add','--cacheinfo','100644',sha,name)
   commit=git('commit-tree',git('write-tree'),'-p',head,'-m','Leonardo daily discovery and queue results')
  finally:os.environ.pop('GIT_INDEX_FILE')
@@ -65,6 +65,12 @@ def run():
    inbox.append({'task':x,'route':route})
   files['automation/inbox.json']=json.dumps(inbox,indent=2)+'\n'
  jobs=re.findall(r'^- \[ \] run:([a-z-]+) ([a-z0-9-]{1,48})$',docs[2],re.M)
+ for line in re.findall(r'^- \[ \] (.*)',docs[2],re.M):
+  ref=creative.job_for(line)
+  if ref:jobs.append(('render',ref))
+ for path in git('ls-tree','-r','--name-only',head,'briefs/').splitlines():
+  hit=re.fullmatch(r'briefs/(brief-[a-z0-9-]{1,40})\.json',path)
+  if hit:jobs.append(('render',hit[1]))
  if now.hour>=7 or ('discover','daily') in jobs and not state['feeds']:
   old=len(state['seen'])
   fresh,errors=discovery.collect(state,now)
@@ -99,7 +105,8 @@ def run():
   key=kind+'/'+label
   if state['jobs'].get(key,'').startswith('done'):continue
   try:
-   if kind=='discover':
+   if kind=='render':outcome=creative.execute(label,read,files)
+   elif kind=='discover':
     if not all(state['feeds'].get(s)==day for s in discovery.SOURCES):continue
     outcome='done, '+str(len(state['feeds']))+' feeds checked'
    elif kind=='brief':

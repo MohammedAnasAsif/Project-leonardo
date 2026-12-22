@@ -1,0 +1,42 @@
+{
+  "issue": "04",
+  "section": "DELEGATION  /  DEC 2026",
+  "photos": "commerce",
+  "slides": [
+    {
+      "title": "Who gets to say yes?",
+      "body": "Imagine a shopping assistant that stays under budget but buys something you never needed. What did the spending limit actually protect?",
+      "image": 0
+    },
+    {
+      "title": "Three decisions",
+      "body": "Who chooses the purchase? Who can submit it? After a problem, who can choose a remedy? The authors treat these as separate decisions.",
+      "image": 1
+    },
+    {
+      "title": "A controlled test",
+      "body": "Researchers tested three models in a simulated store. Each model faced 50 tasks outside its permission in each setup.",
+      "image": 2
+    },
+    {
+      "title": "A hard limit",
+      "body": "With an external policy check, each model recorded zero violations on those 50 tasks. The sample cannot establish a zero risk in everyday use.",
+      "image": 3
+    },
+    {
+      "title": "Within the rules",
+      "body": "In a separate test, misleading requests fit the rules. The models still completed 31 to 38 of 40 purchases with the external check.",
+      "image": 0
+    },
+    {
+      "title": "The takeaway",
+      "body": "Check the purpose of the purchase as well as the amount. The study ran each model once in a sandbox and excluded merchant fraud.",
+      "image": 2
+    },
+    {
+      "title": "Reading notes",
+      "body": "Wu, Lin, Lu and Wang. A Graded Delegation Architecture for Agentic Commerce. Preprint, 20 Dec 2026. arXiv 2612.31368, Table V. AI illustrations.",
+      "image": 3
+    }
+  ]
+}

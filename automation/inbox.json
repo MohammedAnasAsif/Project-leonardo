@@ -30,5 +30,21 @@
   {
     "task": "Prioritize the music-only Reel if voice rights remain uncertain. Complete native composer and physical mobile checks, exact account/copy/media release manifest, and request owner approval for each eligible destination. Do not publish without that approval. Preserve zero additional expenditure.",
     "route": "review"
+  },
+  {
+    "task": "Complete all outstanding creator-credit rerenders for METR, AuroRUA, commerce and both Reel variants, with exact Mohammed Anas Asif credit, refreshed hashes, proofs and full decode. Finish native/mobile previews and per-account manifests by Dec 24 US Eastern evening where feasible. Do not mark completed without evidence.",
+    "route": "review"
+  },
+  {
+    "task": "Launch plan: Friday Dec 25 2026 America/New_York: METR LinkedIn 09:00 EST (19:30 IST), X 11:00 EST (21:30 IST), Threads 12:00 EST (22:30 IST), Instagram carousel 13:00 EST (23:30 IST). These are experimental slots, not verified engagement optimum; Christmas may affect results. Use actual IANA time zone for future DST. Reserve music-only Reel for Dec 26 at 13:00 EST and AuroRUA for Dec 27; commerce only after final review. Do not send both Reel variants. Use music-only if voice rights remain open.",
+    "route": "review"
+  },
+  {
+    "task": "Prepare exact release approval package per platform and account before launch; approval of launch date is not exact-media approval. No publishing or scheduling without explicit approval of final copy/media/account. If approved, use supported native controls and capture canonical live URLs; avoid duplicate sends. If gates fail, hold affected destination and report specific blocker; do not silently substitute media. Zero extra spend.",
+    "route": "review"
+  },
+  {
+    "task": "Continue watchlist and independent research verification without delaying launch; record actual deployed coverage receipts, not planned coverage. Keep credentials and private account data local. Report PC-only tasks and any unavailable native scheduling support honestly.",
+    "route": "review"
   }
 ]

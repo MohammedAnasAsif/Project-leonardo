@@ -118,3 +118,8 @@ Repeat scheduled invocation 21:45:37 to 21:46:03 IST returned 0 and logged no ch
 - 19 new unverified leads in discovery/2026-12-23.json.
 - Pending retry: Proceedings
 - Indexed 27 PDF pages locally for https://arxiv.org/abs/2612.36631. Full editorial reading and verification pending.
+
+## 2026-12-23T09:27+05:30 — Local worker
+
+- 1 new unverified leads in discovery/2026-12-23.json.
+- Feed failures recovered.

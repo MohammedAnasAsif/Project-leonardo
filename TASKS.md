@@ -49,3 +49,11 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
 - [x] Correct the painterly commerce cards, add guided outcomes and per-claim evidence, inspect seven full-size slides and scaled proofs.
 - [x] Reconcile the interrupted paired build and verify the two complete archives, input tracking and approval invalidation.
 - [ ] Obtain physical phone and native platform checks for these versions. Keep commerce v1 retired. Review v2 before distribution.
+
+
+## December 23 — Owner priority and release recovery
+- [ ] run:brief dec23-refresh
+- [ ] Follow WATCHLIST.md: prioritize the exact 30 companies, check official sources and arXiv affiliation, record daily per-company coverage and verified research briefs. Retain independent and academic sources.
+- [ ] Propose a reviewed local discovery extension for the watchlist with source validation, bounded requests, error isolation, date/version and coverage tests. Install only after review; do not claim deployed coverage before observed receipts.
+- [ ] Regenerate every unpublished current carousel and both Reel cuts with closing creator credit Mohammed Anas Asif. Do not reuse old approvals; regenerate previews and SHA-256 manifests, check full-size slides and full video decode.
+- [ ] Prioritize the music-only Reel if voice rights remain uncertain. Complete native composer and physical mobile checks, exact account/copy/media release manifest, and request owner approval for each eligible destination. Do not publish without that approval. Preserve zero additional expenditure.

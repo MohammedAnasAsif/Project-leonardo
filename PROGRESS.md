@@ -112,3 +112,9 @@ Repeat scheduled invocation 21:45:37 to 21:46:03 IST returned 0 and logged no ch
 ## 2026-12-22T23:12+05:30 — Local worker
 
 - Read instructions at d50fa8f25. 4 open checkboxes. See automation/inbox.json for manual items.
+
+## 2026-12-23T09:24+05:30 — Local worker
+
+- 19 new unverified leads in discovery/2026-12-23.json.
+- Pending retry: Proceedings
+- Indexed 27 PDF pages locally for https://arxiv.org/abs/2612.36631. Full editorial reading and verification pending.

@@ -77,3 +77,7 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
   - Leonardo-METR-HD-05.png: `93da1c2b81080153a4a29b303dd5055138a4f69ffb2c01e49b3f1da468a82a37`
   - Leonardo-METR-HD-06.png: `3d21f559a471e17e59f2baa7ae5a2449129a8ee6d05ad0a7aa6844eeceee03ab`
   - Leonardo-METR-HD-07.png: `8d7f040e818aa0ceb1c694981540f4d7cb8a186c2a265f678156d384dcb237ad`
+
+
+## December 24 — owner design approval / launch confirmation
+- Anas replied "Ok we need to start uploading from tomorrow" after reviewing all seven new HD carousel designs. Treat this as approval of the design and confirmation of Friday December 25 launch intent, not approval of unseen platform captions or proof of native composer checks. Retire the older METR visual candidates. Obtain exact caption/account approval in chat and privately transfer the seven hash-matched HD PNGs; complete mobile/native checks, then use the US/UK/Europe overlap slots above. If any gate remains missing, hold that destination and report the blocker. Do not claim scheduled or published without platform evidence. No additional cost.

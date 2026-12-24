@@ -1,0 +1,51 @@
+name: Leonardo radar
+# Finds and ranks new AI leads once a day on GitHub's servers. Free for public repositories. Uses no
+# secrets, installs nothing, and never posts anywhere. To stop it: Actions > Leonardo radar > Disable workflow.
+on:
+  schedule:
+    - cron: '7 1 * * *'   # 06:37 in India. GitHub can start scheduled jobs late.
+  workflow_dispatch:
+  pull_request:
+    paths: ['radar.py', 'test_radar.py', 'WATCHLIST.md', '.github/workflows/radar.yml']
+  push:
+    branches-ignore: [main]
+    paths: ['radar.py', 'test_radar.py', 'WATCHLIST.md', '.github/workflows/radar.yml']
+permissions:
+  contents: read
+concurrency:
+  group: radar-${{ github.ref }}
+jobs:
+  check:
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v test_radar
+      - name: Live run without saving
+        run: python3 radar.py --dry-run | tee -a "$GITHUB_STEP_SUMMARY"
+  daily:
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m unittest test_radar
+      - run: python3 radar.py
+      - run: cat radar/latest.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add radar
+          git commit -m 'Leonardo radar results'
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            sleep 10
+            git pull --rebase origin main
+          done
+          exit 1

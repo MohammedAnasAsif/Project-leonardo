@@ -7,13 +7,16 @@ on:
   workflow_dispatch:
   pull_request:
     paths: ['radar.py', 'test_radar.py', 'WATCHLIST.md', '.github/workflows/radar.yml']
+  push:
+    branches-ignore: [main]
+    paths: ['radar.py', 'test_radar.py', 'WATCHLIST.md', '.github/workflows/radar.yml']
 permissions:
   contents: read
 concurrency:
   group: radar-${{ github.ref }}
 jobs:
   check:
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -24,7 +27,7 @@ jobs:
       - name: Live run without saving
         run: python3 radar.py --dry-run | tee -a "$GITHUB_STEP_SUMMARY"
   daily:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:

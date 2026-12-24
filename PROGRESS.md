@@ -132,3 +132,8 @@ Repeat scheduled invocation 21:45:37 to 21:46:03 IST returned 0 and logged no ch
 ## 2026-12-23T10:42+05:30 — Local worker
 
 - Read instructions at 97b1e2938. 13 open checkboxes. See automation/inbox.json for manual items.
+
+## 2026-12-24T07:12+05:30 — Local worker
+
+- 3 new unverified leads in discovery/2026-12-24.json.
+- Pending retry: arXiv, Reports

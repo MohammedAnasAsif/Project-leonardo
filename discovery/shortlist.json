@@ -1,51 +1,23 @@
 [
   {
     "source": "MIT",
-    "title": "MIT community members elected to the National Academy of Inventors for 2026",
-    "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-    "published": "2026-12-22T15:15:00-05:00",
+    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+    "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+    "published": "2026-12-23T09:40:00-05:00",
     "priority": "24h"
-  },
-  {
-    "source": "DeepMind",
-    "title": "Bringing real-time security oversight to AI agents",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-    "published": "2026-12-22T14:02:46+00:00",
-    "priority": "24h"
-  },
-  {
-    "source": "OpenAI",
-    "title": "An update on OpenAI’s approach to safety cases",
-    "url": "https://openai.com/index/openai-safety-cases-update",
-    "published": "2026-12-22T12:00:00+00:00",
-    "priority": "24h"
-  },
-  {
-    "source": "MIT Technology Review",
-    "title": "AI in science: 5 existential questions, answered",
-    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
-    "published": "2026-12-22T10:00:00+00:00",
-    "priority": "24h"
-  },
-  {
-    "source": "arXiv",
-    "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
-    "url": "https://arxiv.org/abs/2612.36631",
-    "published": "2026-12-22T09:30:04+00:00",
-    "priority": "24h"
-  },
-  {
-    "source": "Nature Machine Intelligence",
-    "title": "Unlocking diverse molecular binding modes using latent feature sampling",
-    "url": "https://www.nature.com/articles/s42256-026-01352-3",
-    "published": "2026-12-22T00:00:00+00:00",
-    "priority": "7d"
   },
   {
     "source": "Proceedings",
-    "title": "ETHICAL AND METHODOLOGICAL ASPECTS OF USING ARTIFICIAL INTELLIGENCE IN THE EDUCATIONAL PROCESS",
-    "url": "https://doi.org/10.70413/zdift-v05-i39-a15046",
-    "published": "2026-12-22T00:00:00+00:00",
+    "title": "O USO DA INTELIGÊNCIA ARTIFICIAL COMO FERRAMENTA DE ACESSIBILIDADE E INCLUSÃO NOS PROCESSOS EDUCACIONAIS",
+    "url": "https://doi.org/10.56238/iiconeduca-104",
+    "published": "2026-12-23T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+    "url": "https://www.nature.com/articles/s42256-026-01346-1",
+    "published": "2026-12-23T00:00:00+00:00",
     "priority": "7d"
   }
 ]

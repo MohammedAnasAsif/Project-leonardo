@@ -19,5 +19,75 @@
     "url": "https://www.nature.com/articles/s42256-026-01346-1",
     "published": "2026-12-23T00:00:00+00:00",
     "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+    "url": "https://arxiv.org/abs/2612.37735",
+    "published": "2026-12-22T18:57:35+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "url": "https://arxiv.org/abs/2612.37731",
+    "published": "2026-12-22T18:56:53+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+    "url": "https://arxiv.org/abs/2612.37726",
+    "published": "2026-12-22T18:55:53+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "url": "https://arxiv.org/abs/2612.37697",
+    "published": "2026-12-22T18:44:22+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+    "url": "https://arxiv.org/abs/2612.37674",
+    "published": "2026-12-22T18:36:09+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+    "url": "https://arxiv.org/abs/2612.37660",
+    "published": "2026-12-22T18:26:51+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+    "url": "https://arxiv.org/abs/2612.37647",
+    "published": "2026-12-22T18:20:12+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+    "url": "https://arxiv.org/abs/2612.37644",
+    "published": "2026-12-22T18:19:18+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+    "url": "https://arxiv.org/abs/2612.37619",
+    "published": "2026-12-22T18:09:15+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+    "url": "https://arxiv.org/abs/2612.37618",
+    "published": "2026-12-22T18:08:57+00:00",
+    "priority": "7d"
   }
 ]

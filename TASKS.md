@@ -66,3 +66,14 @@ Content is technically accurate, visually QA'd, mobile-readable, source-linked, 
 
 ## Launch audience refinement — US, UK and Europe
 - Target US, UK and European audiences in English. Supersede the previous US-only launch slots: Dec 25 LinkedIn 14:00 UTC (09:00 EST / 06:00 PST / 14:00 GMT / 15:00 CET / 19:30 IST); X 15:00 UTC; Threads 16:00 UTC; Instagram 17:00 UTC (12:00 EST / 09:00 PST / 17:00 GMT / 18:00 CET / 22:30 IST). Keep subsequent visual releases at 17:00 UTC initially. Test these overlap windows, not claimed optimal times; adjust using actual audience analytics after launch. Use IANA time zones for DST; Europe spans multiple zones. Maintain all exact-media approval, rights, QA and zero-cost gates.
+
+
+## December 24 — METR cinematic HD review candidate
+- ChatGPT prepared a new seven-card 1080×1350 METR carousel with original AI-generated editorial photographs, accurate proportional chart, concise copy, 2026 caveat and exact closing credit Mohammed Anas Asif. Full-size render and scaled contact-sheet inspection passed; native/mobile composer checks still pending. Exact assets are being delivered privately in chat for owner review; do not use Edition 3 or silently substitute a different export. No public asset upload. The following hashes identify the new candidate; wait for explicit owner approval and private transfer before native checks or release. No post is authorized by this entry.
+  - Leonardo-METR-HD-01.png: `44ccd55ce462c0975583ed23f6901819dc89837d47b2600c399e7de89e5db335`
+  - Leonardo-METR-HD-02.png: `46356273af35a326e19c14e705c550cca5b7f29bcf9bd39d4a8b196ab80435ba`
+  - Leonardo-METR-HD-03.png: `33aa8c98e08932a6db13c55627c8de68cf2e59334a3778b58110af751d165946`
+  - Leonardo-METR-HD-04.png: `d369bc8f0bb4559a5dff96d1682501bbde42be12d9f9f722196c109a104eb383`
+  - Leonardo-METR-HD-05.png: `93da1c2b81080153a4a29b303dd5055138a4f69ffb2c01e49b3f1da468a82a37`
+  - Leonardo-METR-HD-06.png: `3d21f559a471e17e59f2baa7ae5a2449129a8ee6d05ad0a7aa6844eeceee03ab`
+  - Leonardo-METR-HD-07.png: `8d7f040e818aa0ceb1c694981540f4d7cb8a186c2a265f678156d384dcb237ad`

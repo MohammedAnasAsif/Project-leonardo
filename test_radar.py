@@ -78,6 +78,48 @@ class Radar(unittest.TestCase):
         seen = {r.key(rows[0]['url'] + r.norm(rows[0]['title'])): '2026-12-24'}
         self.assertEqual(len(r.rank(rows, seen)), 1)
 
+    def test_dates_in_release_notes(self):
+        for text, want in (('December 22, 2026', '2026-12-22'), ('Dec 21', '2026-12-21'), ('2026.12.15', '2026-12-15'), ('Date: 2026-12-14 \u200b', '2026-12-14')):
+            self.assertEqual(r.date_line(text, NOW).date().isoformat(), want)
+        self.assertEqual(r.date_line('Dec 30', NOW).year, 2025)
+        for text in ('December 2026', 'Major release', 'Shipped December 22, 2026 to all'):
+            self.assertIsNone(r.date_line(text, NOW))
+
+    def test_release_notes_keep_the_right_date(self):
+        body = '# Notes\n\n### December 22, 2026\n\n* We now support [very long exports](https://x.test/a) for every team on the free plan.\n\n### December 1, 2026\n\n* An older change that nobody needs to read about again today.\n'
+        rows = r.release_notes('X', 'OpenAI', 'https://x.test', body, NOW)
+        self.assertEqual([s.day for s, _ in rows], [22, 1])
+        self.assertEqual(rows[0][1]['title'], 'We now support very long exports for every team on the free plan.')
+        with self.assertRaises(ValueError):
+            r.release_notes('X', 'OpenAI', 'https://x.test', 'Access denied', NOW)
+
+    def test_policy_wording_change(self):
+        lines = [f'Rule number {i}: you must not use the service to do harmful thing number {i} to other people.' for i in range(10)]
+        page = lambda ls: '<html><body>' + ''.join(f'<p>{x}</p>' for x in ls) + '</body></html>'
+        a = ('Policy', 'OpenAI', 'policy', 'https://x.test/p')
+        rows, known, n = r.wording(*a, page(lines), None)
+        self.assertEqual((rows, n), ([], 10))
+        self.assertEqual(r.wording(*a, page(lines), known)[0], [])
+        new = 'Rule number 11: you must now tell people when they are talking to an automated system.'
+        rows, _, _ = r.wording(*a, page(lines[1:] + [new]), known)
+        self.assertIn('1 new and 1 removed', rows[0]['title'])
+        self.assertIn('automated system', rows[0]['text'])
+        with self.assertRaises(ValueError):   # a block page must not count as a policy change
+            r.wording(*a, page(lines[:2]), known)
+
+    def test_government_news_must_mention_ai(self):
+        feed = RSS.format('{}', 'Wed, 23 Dec 2026 10:00:00 GMT')
+        def fake(url):
+            if 'whitehouse' in url:
+                return feed.format('Proclamation on national parks')
+            if 'news-and-communications' in url:
+                return feed.format('UK signs memorandum of understanding with AI firm')
+            raise RuntimeError('HTTP 503')
+        with patch.object(r, 'get', fake):
+            rows, _ = r.collect({}, NOW)
+        self.assertEqual([x['kind'] for x in rows], ['policy'])
+        self.assertIn('government agreement', r.score(rows[0])[1])
+
     def test_ambiguous_names(self):
         import re
         self.assertIsNone(re.search(r.WATCHLIST['Perplexity'], 'We report perplexity on held-out text'))

@@ -15,7 +15,7 @@ Start with [AGENTS.md](AGENTS.md), then [BRAND.md](BRAND.md), [TASKS.md](TASKS.m
 - Store small editorial artifacts in Git; keep large media local or in approved artifact storage, sharing links in progress notes.
 
 ## Daily radar
-`radar.py` checks company feeds, sitemaps, arXiv, US policy notices and OpenAI's model shutdown table, then ranks what is new. It runs on GitHub Actions each morning, so no PC has to be on, and costs nothing on a public repository.
+`radar.py` checks company feeds and sitemaps, arXiv, release notes for ChatGPT, Claude, Gemini, Copilot, DeepSeek, Mistral and Grok, the wording of nine company AI policies, US, UK and EU government news, and OpenAI's model shutdown table. It ranks what is new. Public contract searches are kept outside this repository. It runs on GitHub Actions each morning, so no PC has to be on, and costs nothing on a public repository.
 
 - **Read [radar/latest.md](radar/latest.md) first** when choosing a story. It also logs what was read for each of the 30 watchlist companies.
 - Every entry is an unverified lead. AGENTS.md, REVIEW.md and the claims rules still apply before anything is made or published.

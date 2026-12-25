@@ -1,0 +1,86 @@
+[
+  {
+    "source": "MIT",
+    "title": "MIT at COP31: Progress beyond the negotiating table",
+    "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+    "published": "2026-12-24T11:40:00-05:00",
+    "priority": "24h"
+  },
+  {
+    "source": "MIT Technology Review",
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+    "published": "2026-12-24T10:00:00+00:00",
+    "priority": "24h"
+  },
+  {
+    "source": "arXiv",
+    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+    "url": "https://arxiv.org/abs/2612.39769",
+    "published": "2026-12-23T18:59:57+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "url": "https://arxiv.org/abs/2612.39768",
+    "published": "2026-12-23T18:59:52+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+    "url": "https://arxiv.org/abs/2612.39754",
+    "published": "2026-12-23T18:58:02+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+    "url": "https://arxiv.org/abs/2612.39749",
+    "published": "2026-12-23T18:56:11+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+    "url": "https://arxiv.org/abs/2612.39744",
+    "published": "2026-12-23T18:53:43+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "url": "https://arxiv.org/abs/2612.39741",
+    "published": "2026-12-23T18:53:21+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "url": "https://arxiv.org/abs/2612.39739",
+    "published": "2026-12-23T18:52:51+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+    "url": "https://arxiv.org/abs/2612.39708",
+    "published": "2026-12-23T18:37:52+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+    "url": "https://arxiv.org/abs/2612.39703",
+    "published": "2026-12-23T18:36:21+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+    "url": "https://arxiv.org/abs/2612.39702",
+    "published": "2026-12-23T18:35:56+00:00",
+    "priority": "7d"
+  }
+]

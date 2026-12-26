@@ -1,30 +1,9 @@
 [
   {
-    "source": "MIT",
-    "title": "MIT at COP31: Progress beyond the negotiating table",
-    "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-    "published": "2026-12-24T11:40:00-05:00",
-    "priority": "24h"
-  },
-  {
-    "source": "MIT Technology Review",
-    "title": "AI is giving people an extreme case of future shock",
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
-    "published": "2026-12-24T10:00:00+00:00",
-    "priority": "24h"
-  },
-  {
     "source": "arXiv",
-    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-    "url": "https://arxiv.org/abs/2612.39769",
-    "published": "2026-12-23T18:59:57+00:00",
-    "priority": "7d"
-  },
-  {
-    "source": "Proceedings",
-    "title": "Opportunities For Using Artificial Intelligence Technologies In The Educational Process",
-    "url": "https://doi.org/10.68717/icfpesemai2026.v3.014",
-    "published": "2026-12-24T00:00:00+00:00",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "url": "https://arxiv.org/abs/2612.41455",
+    "published": "2026-12-24T18:59:54+00:00",
     "priority": "7d"
   }
 ]

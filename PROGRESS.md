@@ -168,3 +168,7 @@ Repeat scheduled invocation 21:45:37 to 21:46:03 IST returned 0 and logged no ch
 - 10 new unverified leads in discovery/2026-12-26.json.
 - Pending retry: Nature Machine Intelligence, Reports, Proceedings
 - PDF indexing pending retry for https://arxiv.org/abs/2612.41455
+
+## 2026-12-26T07:27+05:30 — Local worker
+
+- Pending retry: Nature Machine Intelligence, Reports

@@ -2,8 +2,7 @@
   "docs": "8ae0260ae8da2f64d5ff17de364d6211982c534e8ef6e38eb5c3ecb11e14f63d",
   "errors": [
     "Nature Machine Intelligence",
-    "Reports",
-    "Proceedings"
+    "Reports"
   ],
   "feeds": {
     "DeepMind": "2026-12-26",
@@ -12,7 +11,7 @@
     "Microsoft Research": "2026-12-26",
     "Nature Machine Intelligence": "2026-12-24",
     "OpenAI": "2026-12-26",
-    "Proceedings": "2026-12-25",
+    "Proceedings": "2026-12-26",
     "Reports": "2026-12-23",
     "arXiv": "2026-12-26"
   },

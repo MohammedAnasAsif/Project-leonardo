@@ -2,11 +2,10 @@
   "docs": "8ae0260ae8da2f64d5ff17de364d6211982c534e8ef6e38eb5c3ecb11e14f63d",
   "errors": [
     "Nature Machine Intelligence",
-    "DeepMind",
     "Reports"
   ],
   "feeds": {
-    "DeepMind": "2026-12-26",
+    "DeepMind": "2026-12-27",
     "MIT": "2026-12-27",
     "MIT Technology Review": "2026-12-27",
     "Microsoft Research": "2026-12-27",

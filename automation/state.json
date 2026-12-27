@@ -2,18 +2,19 @@
   "docs": "8ae0260ae8da2f64d5ff17de364d6211982c534e8ef6e38eb5c3ecb11e14f63d",
   "errors": [
     "Nature Machine Intelligence",
+    "DeepMind",
     "Reports"
   ],
   "feeds": {
     "DeepMind": "2026-12-26",
-    "MIT": "2026-12-26",
-    "MIT Technology Review": "2026-12-26",
-    "Microsoft Research": "2026-12-26",
+    "MIT": "2026-12-27",
+    "MIT Technology Review": "2026-12-27",
+    "Microsoft Research": "2026-12-27",
     "Nature Machine Intelligence": "2026-12-24",
-    "OpenAI": "2026-12-26",
-    "Proceedings": "2026-12-26",
+    "OpenAI": "2026-12-27",
+    "Proceedings": "2026-12-27",
     "Reports": "2026-12-23",
-    "arXiv": "2026-12-26"
+    "arXiv": "2026-12-27"
   },
   "history": [
     "2026-12-21",
@@ -21,7 +22,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "jobs": {
     "brief/dec23-refresh": "done, 7 source-diverse leads for editorial review",
@@ -76,6 +78,7 @@
     "0f46586a99c972737b2ba335e043369f868c559a82caa75865ab84227264c37a",
     "0ffa664f9967aba8867a136d0ac2052242535cf4e73b09301087b573ef3a765c",
     "122db0694cfc40ba6849cd879ec6a7bc441eeee94b4428cdf25f047b80f4f304",
+    "13f7c3ee878c43d30076137df9954acc0d9e83a289bcbf8da44d88417e806759",
     "1451a5640918ff06cb7077ec3f5f04d2e1b597e84deb6c42bff2e5d2ad07b3c3",
     "18ae336ca00e74a67160dd1af6297cfbf1c434d946c706c09781c367dc84ea18",
     "1a0306e33d37e7e7b06e2817ae917f408ef3e5fe91714003f34bfde455971276",
@@ -134,6 +137,7 @@
     "56e07f7b85327aedfd658b3d7f26c4a44b9692268f7ec5da49fcb0cbca7c8447",
     "571f49a22c1ecb5a9505d75f95a65d3594f438904f80518f1fad1fbb84c2a61c",
     "57b306c3163ef4f08b3811b388a4df74c810dc075fc37fe12cab80f1f91ed58b",
+    "57f4a809417b7f240a38cbf4c68df52a57ef86a9d3906b002eab605c6592e627",
     "5894bd3753532793f218db455422c93fbb1a16901800c6a96dd0ffdcfb1843eb",
     "5a6a5add3f9faae24af15226da145f4c9fc36a7a8c575f37115b6f4afba0c58d",
     "5b231e327e90e3ecba29209a064be0e3af1a73164071a661b5df5fefa153cc14",

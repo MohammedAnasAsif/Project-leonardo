@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T07:06",
+ "checked": "2026-12-27T06:57",
  "sources": [
   {
    "source": "OpenAI",
@@ -17,7 +17,7 @@
    "source": "Google Research",
    "ok": true,
    "note": "read, 100 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "Microsoft Research",
@@ -35,7 +35,7 @@
    "source": "AWS Machine Learning",
    "ok": true,
    "note": "read, 20 entries",
-   "fresh": 4
+   "fresh": 0
   },
   {
    "source": "Amazon Science",
@@ -83,7 +83,7 @@
    "source": "Databricks",
    "ok": true,
    "note": "read, 10 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "Palantir",
@@ -95,7 +95,7 @@
    "source": "ElevenLabs",
    "ok": true,
    "note": "read, 50 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "Waymo",
@@ -131,7 +131,7 @@
    "source": "MIT News",
    "ok": true,
    "note": "read, 50 entries",
-   "fresh": 2
+   "fresh": 1
   },
   {
    "source": "Nature Machine Intelligence",
@@ -371,7 +371,7 @@
    "source": "arXiv",
    "ok": true,
    "note": "read, 1000 entries",
-   "fresh": 748
+   "fresh": 257
   },
   {
    "source": "US Federal Register",
@@ -383,24 +383,10 @@
    "source": "OpenAI shutdowns",
    "ok": true,
    "note": "read, 157 entries",
-   "fresh": 18
+   "fresh": 19
   }
  ],
  "leads": [
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Leading New ICT to Build a Better Connected Grid",
-   "url": "https://www.huawei.com/en/news/2016/7/leading-new-ict",
-   "published": "2026-12-25T22:20",
-   "text": "Huawei and Provincial Electricity Authority (PEA) today co-hosted the Intelligent Power Grid Summit 2016 under the theme \"Leading New ICT, Building a Better Connected Intelligent Grid\". Over 300 executives including Thai government representatives and global industry experts attended the Summit which focused on helping power companies advance digital transformation through innovative ICT to drive efficiency, growth and sustainability.",
-   "score": 5,
-   "why": [
-    "useful to a business",
-    "about people, not only models"
-   ]
-  },
   {
    "source": "OpenAI shutdowns",
    "kind": "shutdown",
@@ -592,252 +578,23 @@
    "source": "OpenAI shutdowns",
    "kind": "shutdown",
    "company": "OpenAI",
+   "title": "Switches off Feb 10, 2027: gpt-image-2, gpt-image-2-2026-04-21",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "published": "2027-02-10T00:00",
+   "text": "",
+   "score": 5,
+   "why": []
+  },
+  {
+   "source": "OpenAI shutdowns",
+   "kind": "shutdown",
+   "company": "OpenAI",
    "title": "Switches off Jan 11, 2027: service_tier: fast, priority",
    "url": "https://developers.openai.com/api/docs/deprecations",
    "published": "2027-01-11T00:00",
    "text": "",
    "score": 5,
    "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "GlobalData and Huawei Release the High-Stability Core Network White Paper Unveiling the First Core Network Reliability Standard",
-   "url": "https://www.huawei.com/en/news/2023/12/highstability-corenetwork-whitepaper",
-   "published": "2026-12-25T22:20",
-   "text": "During the 2023 5G Core Network Summit, GlobalData, a world-renowned consulting firm, released the High-Stability Core Network White Paper together with AIS, Entel, Sunrise, stc, Türk Telekom, and Huawei.",
-   "score": 2,
-   "why": [
-    "useful to a business"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei and Baidu Sign MOU to Jointly Develop Indoor Mobile Internet",
-   "url": "https://www.huawei.com/en/news/2015/03/hw_415937",
-   "published": "2026-12-25T22:20",
-   "text": "Huawei, a leading global ICT solutions provider, along with Baidu, the world's leading integrated Internet service provider, formally signed a Memorandum of Understanding (MoU) of cooperation between Huawei's innovative solution \"Service Anchor\" and \"Baidu map\". With the joint development of technical innovation, product development, and marketing promotion, Huawei and Baidu plan to accelerate the development of mobile internet applications based on indoor scenarios. To further explore the new business models for launching ICT convergence solutions across the industry achieving a win-win strategic cooperation.",
-   "score": 2,
-   "why": [
-    "useful to a business"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Recognized as a Leader in Gartner ® Magic Quadrant™ for Enterprise Storage Platforms, 2026",
-   "url": "https://www.huawei.com/en/news/2026/8/gartner-data-storage",
-   "published": "2026-12-25T22:20",
-   "text": "Huawei Recognized as a Leader in Gartner® Magic Quadrant™ for Enterprise Storage Platforms, 2026.",
-   "score": 2,
-   "why": [
-    "useful to a business"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Launches the 5.5G Intelligent Core Network Solution to Empower More New Business",
-   "url": "https://www.huawei.com/en/news/2023/11/intelligent-corenetwork",
-   "published": "2026-12-25T22:20",
-   "text": "At the 5G Core Summit hosted by Informa Tech, George Gao, President of Huawei Cloud Core Network Product Line, launched the 5.5G Intelligent Core Network solution. The solution is equipped with native intelligence, making it powerful enough to implement service intelligence, network intelligence, and O&M intelligence, so as to empower more new business, and light up an intelligent world.",
-   "score": 2,
-   "why": [
-    "useful to a business"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Li Peng: Powering a positive 5G business cycle and embracing 5.5G (5G-A)",
-   "url": "https://www.huawei.com/en/news/2023/10/huaweilipeng-5ga",
-   "published": "2026-12-25T22:20",
-   "text": "Today, Huawei kicked off the 14th Global Mobile Broadband Forum in Dubai, UAE. Li Peng, Huawei's Corporate Senior Vice President and President of the company's Carrier BG, delivered a keynote at the event.",
-   "score": 2,
-   "why": [
-    "useful to a business"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Summit Explored Reshaping IT to Fuel Digital Banking Transformation",
-   "url": "https://www.huawei.com/en/news/2016/3/the-4th-global-fsi-summit",
-   "published": "2026-12-25T22:20",
-   "text": "Huawei co-hosted the 4th Global FSI Summit with renowned industry publication, The Banker, at CeBIT 2016 on March 16, 2016. With the theme of \"Reshaping IT to Fuel Digital Banking Transformation\", the Summit brought together over 200 industry experts and global financial customers, including “Financial Times”, China Construction Bank (CCB), BNP Paribas, Santander Central Hispano S.A, Worldline, to discuss the impact of digitalization on customer behavior, channel services, product innovation, and business operation, as well as the future of digital transformation.",
-   "score": 2,
-   "why": [
-    "useful to a business"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Ethernet Switches Maintain Leading Position Globally and Hold Top Spot in China for Third Consecutive Year",
-   "url": "https://www.huawei.com/en/news/2018/4/ethernet-switches-top-third-consecutive-year",
-   "published": "2026-12-25T22:20",
-   "text": "Huawei maintained strong momentum throughout 2017 and continued to play a leading role in the global Ethernet switch market, according to the Worldwide Quarterly Ethernet Switch Tracker 2017 Q4 report released by International Data Corporation (IDC). IDC noted that Huawei also held onto the top spot in the Chinese Ethernet switch market in 2017.",
-   "score": 2,
-   "why": [
-    "useful to a business"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Launches Spark Ignite 2022 for Thai Start-ups",
-   "url": "https://www.huawei.com/en/news/2022/7/spark-thailand-startup-competition",
-   "published": "2026-12-25T22:20",
-   "text": "Spark Ignite 2022 – Thailand has been launched by Huawei and its partners from the government and the private sector.",
-   "score": 2,
-   "why": [
-    "about people, not only models"
-   ]
-  },
-  {
-   "source": "DeepSeek notes",
-   "kind": "tool",
-   "company": "DeepSeek",
-   "title": "Search API now supports image search ​",
-   "url": "https://api-docs.deepseek.com/updates/",
-   "published": "2026-12-25T00:00",
-   "text": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search. Results contain images and text, and image search is billed at the same rate as text search. See the Web Search guide for details.",
-   "score": 1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Collaborates with Tsinghua University and the Chinese Academy of Sciences to Win a Total of Five Awards in the Low-Power Image Recognition Challenge",
-   "url": "https://www.huawei.com/en/news/2015/06/hw_441401",
-   "published": "2026-12-25T22:20",
-   "text": "Huawei recently participated and won several awards in the Low-Power Image Recognition Challenge (LPIRC) at the Design Automation Conference 2015 (DAC 2015) held in San Francisco, working with two different partners to discover the best technology in both image recognition and energy conservation. Partnering with Tsinghua University, the joint team won the “Champion” and “Third” awards, and also the “highest accuracy with low energy” award. In the same challenge Huawei also partnered with the Institute of Automation, Chinese Academy of Sciences (CASIA) and won the “Second” and “least energy with good accuracy” awards. The Huawei joint teams both demonstrated strong technical solutions delivering high image recognition accuracy with low energy consumption. The aim of this challenge is to develop future cognitive computing systems.",
-   "score": 0,
-   "why": [
-    "about tools people use"
-   ]
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei, NYP to set up first Huawei ICT academy in Singapore",
-   "url": "https://www.huawei.com/en/news/2018/2/first-huawei-ict-academy-singapore",
-   "published": "2026-12-25T22:20",
-   "text": "Huawei, a global information and communications technology (ICT) solutions provider, and Nanyang Polytechnic (NYP) agreed to set up the first ICT Academy in Singapore as part of Huawei’s global initiative to support ICT skills development.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei: Evolving to 5.5G Core, from Connectivity to Service Enablement",
-   "url": "https://www.huawei.com/en/news/2022/11/evolving-5-point-5g-core",
-   "published": "2026-12-25T22:20",
-   "text": "Recently, 5G Core Summit 2022 was held by Informa Tech and Huawei in Bangkok.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei holds Western Europe Partner Summit 2018: Win Together in the Digital Era",
-   "url": "https://www.huawei.com/en/news/2018/3/huawei-western-europe-partner-summit-2018",
-   "published": "2026-12-25T22:20",
-   "text": "From March 15 to 16, more than 500 partners attended this year’s Huawei Western Europe Partner Summit, which was held under the theme “Together, We Win”. During the summit, further details of Huawei’s partner program were introduced and the channel strategy to boost the win-win opportunity was strengthened.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Introduces ‘TechCity 2.0’ to Drive a Better Connected World",
-   "url": "https://www.huawei.com/en/news/2016/11/huawei-introduces-techcity2",
-   "published": "2026-12-25T22:20",
-   "text": "At the 2016 Global Mobile Broadband Forum, Huawei officially outlined the new concept of ‘TechCity 2.0’, stimulating a new level of cooperation with telecom operators all around the world.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei 4.5G (TDD+) Awarded GTI Outstanding Contributions for Innovative Solution and Application and Innovative Technical Product",
-   "url": "https://www.huawei.com/en/news/2016/2/rong-huo-2xiang-gti-2015niandu-da-jiang",
-   "published": "2026-12-25T22:20",
-   "text": "The Global TD-LTE Initiative (GTI) Awards 2015 presentation ceremony was held during the Mobile Word Congress (MWC) this year. Huawei won the awards of outstanding contribution in the innovative solution and application as well as innovative technical product categories. These awards lend prestige and recognition to Huawei’s progress in 4.5G (TDD+) technological innovation, commercial implementatio, and E2E industry growth.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei announces royalty rates for its patent license programs",
-   "url": "https://www.huawei.com/en/news/2023/7/ipr-innovation-horizon",
-   "published": "2026-12-25T22:20",
-   "text": "On Thursday, one of the world’s largest patent holders, Huawei, announced royalty rates for its handsets, Wi-Fi, and IoT patent license programs.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Hosted Green & Resilience Elite Club: Accelerating Green & Resilient Networks to Enable CHB Collaborative Development",
-   "url": "https://www.huawei.com/en/news/2026/3/mwc-green-resilience",
-   "published": "2026-12-25T22:20",
-   "text": "During Mobile World Congress (MWC) 2026, Huawei supported by content from GSMA Intelligence, hosted the third \"Green & Resilience Elite Club.\"",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei Releases “Design Guide for Campus Wi-Fi Networks in the Wi-Fi 6 Era v1.0” White Paper",
-   "url": "https://www.huawei.com/en/news/2019/4/huawei-design-guide-campus-wi-fi-networks",
-   "published": "2026-12-25T22:20",
-   "text": "Today Huawei released a new white paper entitled “Design Guide for Campus Wi-Fi Networks in the Wi-Fi 6 Era v1.0” at the Global Education Digital Transformation Summit in Shanghai, China.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "T-Mobile Signs a 5-year Strategic Cooperation Agreement with Huawei to Develop Wireless HBB Services",
-   "url": "https://www.huawei.com/en/news/2017/2/t-mobile-5year-strategic-agreement",
-   "published": "2026-12-25T22:20",
-   "text": "T-Mobile Austria recently signed a 5-year strategic cooperation agreement with Huawei regarding 4.5G-based E2E network upgrades and particularly, wireless to the x (WTTx) services.",
-   "score": -1,
-   "why": []
-  },
-  {
-   "source": "Huawei",
-   "kind": "company",
-   "company": "Huawei",
-   "title": "Huawei's Christopher Donley, OPEN-O TSC Chairman, Presents the OPEN-O Architecture at its first Webinar",
-   "url": "https://www.huawei.com/en/news/2016/7/the-open-o-architecture-at-its-first-webinar",
-   "published": "2026-12-25T22:20",
-   "text": "In early June, the industry's first end-to-end open source community focused on SDN/NFV Orchestration, OPEN-O was launched. The OPEN-O Governing Board (GB) elected China Mobile’s Dr. Deng Hui as Chair of the OPEN-O Project and Huawei’s Mr. Christopher Donley as Technical Steering Committee (TSC) Chair.",
-   "score": -6,
-   "why": [
-    "minus: not a story"
-   ]
   }
  ]
 }

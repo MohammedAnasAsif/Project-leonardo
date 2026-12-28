@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T06:57",
+ "checked": "2026-12-28T07:54",
  "sources": [
   {
    "source": "OpenAI",
@@ -11,7 +11,7 @@
    "source": "Google DeepMind",
    "ok": true,
    "note": "read, 100 entries",
-   "fresh": 0
+   "fresh": 1
   },
   {
    "source": "Google Research",
@@ -77,7 +77,7 @@
    "source": "CoreWeave",
    "ok": true,
    "note": "read, 100 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "Databricks",
@@ -131,7 +131,7 @@
    "source": "MIT News",
    "ok": true,
    "note": "read, 50 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "Nature Machine Intelligence",
@@ -209,7 +209,7 @@
    "source": "UK government news",
    "ok": true,
    "note": "read, 20 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "UK policy papers",
@@ -263,13 +263,13 @@
    "source": "Claude API notes",
    "ok": true,
    "note": "read, 453 entries",
-   "fresh": 15
+   "fresh": 4
   },
   {
    "source": "Claude app notes",
    "ok": true,
    "note": "read, 20 entries",
-   "fresh": 11
+   "fresh": 1
   },
   {
    "source": "ChatGPT notes",
@@ -281,7 +281,7 @@
    "source": "OpenAI API notes",
    "ok": true,
    "note": "read, 299 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "Gemini API notes",
@@ -371,7 +371,7 @@
    "source": "arXiv",
    "ok": true,
    "note": "read, 1000 entries",
-   "fresh": 257
+   "fresh": 0
   },
   {
    "source": "US Federal Register",
@@ -595,6 +595,19 @@
    "text": "",
    "score": 5,
    "why": []
+  },
+  {
+   "source": "Google DeepMind",
+   "kind": "company",
+   "company": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50",
+   "text": "",
+   "score": 0,
+   "why": [
+    "about tools people use"
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T07:54",
+ "checked": "2026-12-29T07:59",
  "sources": [
   {
    "source": "OpenAI",
@@ -29,13 +29,13 @@
    "source": "Meta Engineering",
    "ok": true,
    "note": "read, 9 entries",
-   "fresh": 0
+   "fresh": 1
   },
   {
    "source": "AWS Machine Learning",
    "ok": true,
    "note": "read, 20 entries",
-   "fresh": 0
+   "fresh": 3
   },
   {
    "source": "Amazon Science",
@@ -71,13 +71,13 @@
    "source": "Huawei",
    "ok": true,
    "note": "read, 20 entries",
-   "fresh": 20
+   "fresh": 1
   },
   {
    "source": "CoreWeave",
    "ok": true,
    "note": "read, 100 entries",
-   "fresh": 0
+   "fresh": 1
   },
   {
    "source": "Databricks",
@@ -245,7 +245,7 @@
    "source": "GitHub Copilot updates",
    "ok": true,
    "note": "read, 10 entries",
-   "fresh": 3
+   "fresh": 1
   },
   {
    "source": "Google Workspace updates",
@@ -263,19 +263,19 @@
    "source": "Claude API notes",
    "ok": true,
    "note": "read, 453 entries",
-   "fresh": 4
+   "fresh": 0
   },
   {
    "source": "Claude app notes",
    "ok": true,
    "note": "read, 20 entries",
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "ChatGPT notes",
    "ok": true,
    "note": "read, 538 entries",
-   "fresh": 2
+   "fresh": 1
   },
   {
    "source": "OpenAI API notes",
@@ -286,7 +286,7 @@
   {
    "source": "Gemini API notes",
    "ok": true,
-   "note": "read, 324 entries",
+   "note": "read, 326 entries",
    "fresh": 0
   },
   {
@@ -369,8 +369,8 @@
   },
   {
    "source": "arXiv",
-   "ok": true,
-   "note": "read, 1000 entries",
+   "ok": false,
+   "note": "RuntimeError: HTTP 429",
    "fresh": 0
   },
   {
@@ -597,17 +597,68 @@
    "why": []
   },
   {
-   "source": "Google DeepMind",
+   "source": "AWS Machine Learning",
    "kind": "company",
-   "company": "Google DeepMind",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "published": "2026-12-27T14:50",
-   "text": "",
+   "company": "Amazon Web Services",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-28T18:05",
+   "text": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+   "score": 3,
+   "why": [
+    "useful to a business",
+    "about tools people use"
+   ]
+  },
+  {
+   "source": "Huawei",
+   "kind": "company",
+   "company": "Huawei",
+   "title": "Huawei Now a Fifth-Time Customer's Choice in the 2026 Gartner® Peer Insights™ Voice of the Customer for Primary Storage Platforms",
+   "url": "https://www.huawei.com/en/news/2026/12/psp-customers-choice",
+   "published": "2026-12-28T14:36",
+   "text": "Huawei has been recognized as a Customers' Choice in the 2026 Gartner Peer Insights™ Voice of the Customer report for Primary Storage Platforms for the fifth time in a row.",
+   "score": 2,
+   "why": [
+    "useful to a business"
+   ]
+  },
+  {
+   "source": "Meta Engineering",
+   "kind": "company",
+   "company": "Meta",
+   "title": "Astryx: Building a Design System With the Community",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "published": "2026-12-28T17:00",
+   "text": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...] Read More... The post Astryx: Building a Design System With the Community appeared first on Engineering at Meta .",
    "score": 0,
    "why": [
     "about tools people use"
    ]
+  },
+  {
+   "source": "AWS Machine Learning",
+   "kind": "company",
+   "company": "Amazon Web Services",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "published": "2026-12-28T17:08",
+   "text": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+   "score": 0,
+   "why": [
+    "about tools people use"
+   ]
+  },
+  {
+   "source": "AWS Machine Learning",
+   "kind": "company",
+   "company": "Amazon Web Services",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "published": "2026-12-28T16:30",
+   "text": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+   "score": -1,
+   "why": []
   }
  ]
 }

@@ -1,7 +1,6 @@
 {
   "docs": "8ae0260ae8da2f64d5ff17de364d6211982c534e8ef6e38eb5c3ecb11e14f63d",
   "errors": [
-    "Nature Machine Intelligence",
     "Reports"
   ],
   "feeds": {
@@ -9,7 +8,7 @@
     "MIT": "2026-12-29",
     "MIT Technology Review": "2026-12-29",
     "Microsoft Research": "2026-12-29",
-    "Nature Machine Intelligence": "2026-12-24",
+    "Nature Machine Intelligence": "2026-12-29",
     "OpenAI": "2026-12-29",
     "Proceedings": "2026-12-29",
     "Reports": "2026-12-23",

@@ -1,0 +1,107 @@
+[
+  {
+    "source": "Proceedings",
+    "title": "Bibliometric Analysis of Artificial Intelligence Research in Dental Age Estimation",
+    "url": "https://doi.org/10.36287/setsci.27.3.012",
+    "published": "2026-12-30T00:00:00+00:00",
+    "priority": "24h"
+  },
+  {
+    "source": "Proceedings",
+    "title": "THE DIDACTIC POTENTIAL OF ARTIFICIAL INTELLIGENCE IN THE EDUCATIONAL PROCESS",
+    "url": "https://doi.org/10.70413/zdpp-v05-i40-a15685",
+    "published": "2026-12-29T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "Design of computer network security risk assessment system empowered by artificial intelligence technology",
+    "url": "https://doi.org/10.1117/12.3140518",
+    "published": "2026-12-29T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "Application of generative artificial intelligence in the training of information security specialists",
+    "url": "https://doi.org/10.68134/ah.2026-12-29.022",
+    "published": "2026-12-29T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "A machine learning approach for predicting firm productivity based on artificial intelligence adoption",
+    "url": "https://doi.org/10.1117/12.3141414",
+    "published": "2026-12-29T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "url": "https://arxiv.org/abs/2612.45391",
+    "published": "2026-12-28T18:59:43+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "url": "https://arxiv.org/abs/2612.45385",
+    "published": "2026-12-28T18:59:05+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+    "url": "https://arxiv.org/abs/2612.45373",
+    "published": "2026-12-28T18:56:11+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+    "url": "https://arxiv.org/abs/2612.45357",
+    "published": "2026-12-28T18:49:10+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+    "url": "https://arxiv.org/abs/2612.45349",
+    "published": "2026-12-28T18:46:47+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.45343",
+    "published": "2026-12-28T18:43:47+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+    "url": "https://arxiv.org/abs/2612.45335",
+    "published": "2026-12-28T18:35:53+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+    "url": "https://arxiv.org/abs/2612.45306",
+    "published": "2026-12-28T18:23:32+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+    "url": "https://arxiv.org/abs/2612.45303",
+    "published": "2026-12-28T18:23:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "arXiv",
+    "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+    "url": "https://arxiv.org/abs/2612.45280",
+    "published": "2026-12-28T18:06:01+00:00",
+    "priority": "7d"
+  }
+]

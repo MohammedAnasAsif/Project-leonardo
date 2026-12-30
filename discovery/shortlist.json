@@ -1,9 +1,16 @@
 [
   {
     "source": "Proceedings",
-    "title": "From Data to Sustainable Decision-Making in Municipal Companies: Integrating ESG, Environmental Management Accounting and Artificial Intelligence",
-    "url": "https://doi.org/10.84213/pxgrp9",
-    "published": "2026-12-28T00:00:00+00:00",
+    "title": "Bibliometric Analysis of Artificial Intelligence Research in Dental Age Estimation",
+    "url": "https://doi.org/10.36287/setsci.27.3.012",
+    "published": "2026-12-30T00:00:00+00:00",
+    "priority": "24h"
+  },
+  {
+    "source": "arXiv",
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "url": "https://arxiv.org/abs/2612.45391",
+    "published": "2026-12-28T18:59:43+00:00",
     "priority": "7d"
   }
 ]

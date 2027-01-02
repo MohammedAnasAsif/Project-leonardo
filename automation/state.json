@@ -1,10 +1,8 @@
 {
   "docs": "8ae0260ae8da2f64d5ff17de364d6211982c534e8ef6e38eb5c3ecb11e14f63d",
-  "errors": [
-    "DeepMind"
-  ],
+  "errors": [],
   "feeds": {
-    "DeepMind": "2026-12-30",
+    "DeepMind": "2027-01-02",
     "MIT": "2027-01-02",
     "MIT Technology Review": "2027-01-02",
     "Microsoft Research": "2027-01-02",

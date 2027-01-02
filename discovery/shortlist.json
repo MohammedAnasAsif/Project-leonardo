@@ -1,16 +1,37 @@
 [
   {
-    "source": "Proceedings",
-    "title": "Bibliometric Analysis of Artificial Intelligence Research in Dental Age Estimation",
-    "url": "https://doi.org/10.36287/setsci.27.3.012",
-    "published": "2026-12-30T00:00:00+00:00",
-    "priority": "24h"
+    "source": "Reports",
+    "title": "Incremental value of imaging artificial intelligence over clinical models for molecular diagnosis and prognosis in gynaecological cancers: protocol for a systematic review and meta-analysis of head-to-head comparisons",
+    "url": "https://doi.org/10.37766/inplasy2027.1.0005",
+    "published": "2027-01-01T00:00:00+00:00",
+    "priority": "7d"
   },
   {
     "source": "arXiv",
-    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-    "url": "https://arxiv.org/abs/2612.45391",
-    "published": "2026-12-28T18:59:43+00:00",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "url": "https://arxiv.org/abs/2612.51184",
+    "published": "2026-12-31T18:57:20+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "MIT",
+    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "published": "2026-12-31T11:00:00-05:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Proceedings",
+    "title": "When GenAI Meets Quilt Math: Co-Designing Quilts with Artificial Intelligence",
+    "url": "https://doi.org/10.31274/itaa.27592",
+    "published": "2026-12-31T00:00:00+00:00",
+    "priority": "7d"
+  },
+  {
+    "source": "Nature Machine Intelligence",
+    "title": "Sampling global atmospheric states at the kilometre scale with denoising diffusion",
+    "url": "https://www.nature.com/articles/s42256-026-01343-4",
+    "published": "2026-12-29T00:00:00+00:00",
     "priority": "7d"
   }
 ]

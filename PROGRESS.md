@@ -204,3 +204,9 @@ Repeat scheduled invocation 21:45:37 to 21:46:03 IST returned 0 and logged no ch
 
 - 15 new unverified leads in discovery/2026-12-30.json.
 - Indexed 16 PDF pages locally for https://arxiv.org/abs/2612.45391. Full editorial reading and verification pending.
+
+## 2027-01-02T13:44+05:30 — Local worker
+
+- 15 new unverified leads in discovery/2027-01-02.json.
+- Pending retry: DeepMind
+- Indexed 17 PDF pages locally for https://arxiv.org/abs/2612.51184. Full editorial reading and verification pending.
